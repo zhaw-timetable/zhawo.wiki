@@ -1,5 +1,3 @@
-# Sprint Planning BA
-
 ## Content
 
 - [Sprint Planning](#sprint-planning)
