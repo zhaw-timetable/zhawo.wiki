@@ -22,8 +22,13 @@
 
 ## Bachelor Arbeit
 
+[Source Files](https://github.com/zhaw-timetable/zhawo/tree/master/docs/latex/BA)
 
 ## Projekt Arbeit
+
+[Source Files](https://github.com/zhaw-timetable/zhawo/tree/master/docs/latex/BA)
+
+[PDF](https://github.com/zhaw-timetable/zhawo/blob/master/docs/ProjektArbeit_ZHAWo_Bachmann_Visser.pdf)
 
 ## Set Up
 You will need pdflatex and the [markdown package](https://www.overleaf.com/learn/latex/Articles/How_to_write_in_Markdown_on_Overleaf) to edit our documentations.

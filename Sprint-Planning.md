@@ -1,3 +1,3 @@
 ## Sprint Planning
 
-Find all info regarding the Sprint Planning.
+All info regarding the Sprint Planning.

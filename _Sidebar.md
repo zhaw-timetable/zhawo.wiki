@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [CampusInfo API](./CampusInfo-API)
   * [Deploy](./Deploy)
   * [Documentation](./Documentation)
   * [Sprint Planning](./Sprint-Planning)
