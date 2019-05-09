@@ -5,7 +5,7 @@
 </p>
     <hr>
   <p align="center">
-  <img src="docs/assets/zhawoLogo.png?raw=true" height="200" width="200" />
+  <img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/assets/zhawoLogo.png?raw=true" height="200" width="200" />
 </p>
 
 <hr>
