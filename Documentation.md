@@ -3,9 +3,14 @@
 - [Projekt Arbeit](#projekt-arbeit)
 - [Set Up](#set-up)
   - [Install Latex](#install-latex)
-  - [Install Latex](#install-latex)
-  - [Install Latex](#install-latex)
-- [File Structure](#file-structure)
+  - [Install Latex](#install-markdown-package)
+  - [Install Latex](#vscode-set-up)
+- [Latex](#latex)
+  - [Main file](#main-file)
+  - [Header/Footer](#headerfooter)
+  - [Sections](#sections)
+
+[toc]
 
 <hr>
 ## Set Up
@@ -62,7 +67,7 @@ Add to settings:
   "latex-workshop.view.pdf.viewer": "tab"
 ```
 
-## File Structure
+## Latex
 
 ### Main file
 
@@ -119,15 +124,15 @@ some text
 
 You can use both latex and Markdown syntax.
 
-## MD Files
+### Markdown Files
 
-If needed MD files can be included.
+If needed Markdown files can be included.
 
 ```latex
 \markdownInput{example.md}
 ```
 
-## Images
+### Images
 
 Images are placed in the _assets_ folder.
 
@@ -165,7 +170,7 @@ As you can see in the figure \ref{fig:mesh1} % adds figure number
 
 https://www.overleaf.com/learn/latex/Inserting_Images
 
-## Quotes
+### Quotes
 
 Typing quotations with this package is quite easy:
 
@@ -176,7 +181,7 @@ are possible}
 
 https://www.overleaf.com/learn/latex/Typesetting_quotations
 
-## Bibliography
+### Bibliography
 
 Current Cition Style: ieee
 change in Main File:
@@ -218,7 +223,7 @@ Reference the source:
 
 https://www.latex-tutorial.com/tutorials/bibtex/
 
-## Font
+### Font
 
 Chnage Font default = Computer Modern
 
@@ -230,7 +235,7 @@ Chnage Font default = Computer Modern
 Find supported fonts:
 http://www.tug.dk/FontCatalogue/
 
-## Include pdfpages
+### Include pdfpages
 
 ```latex
 \usepackage{pdfpages}
