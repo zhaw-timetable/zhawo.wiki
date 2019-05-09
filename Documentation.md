@@ -1,16 +1,31 @@
-## Prerequisites
+## Content
 
-- pdflatex
-  - --shell-escape
-- markdown package (https://www.overleaf.com/learn/latex/Articles/How_to_write_in_Markdown_on_Overleaf)
+- [Projekt Arbeit](#projekt-arbeit)
+- [Set Up](#set-up)
+  - [Install Latex](#install-latex)
+  - [Install Latex](#install-latex)
+  - [Install Latex](#install-latex)
+- [File Structure](#file-structure)
 
-### How to install Latex
+<hr>
+## Set Up
+You will need pdflatex and the [markdown package](https://www.overleaf.com/learn/latex/Articles/How_to_write_in_Markdown_on_Overleaf) to edit our documentations.
+
+### Install Latex
 
 Osx : [Install Latex](https://sourabhbajaj.com/mac-setup/LaTeX/)
 
 Windows: [Install Latex](https://miktex.org/download)
 
-### Vscode
+### Install markdown package
+
+
+Osx : [Installing LaTeX Packages for macTeX](https://www.youtube.com/watch?v=yOsFrt0havY)
+
+Windows: [Installing LaTeX Packages for MikTeX on Windows](https://www.youtube.com/watch?v=_6GdlfLC1lY)
+
+### Vscode Set Up
+We recommend using Vscode to edit your Latex files.
 
 Install [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop).
 
@@ -47,7 +62,7 @@ Add to settings:
   "latex-workshop.view.pdf.viewer": "tab"
 ```
 
-## Set Up
+## File Structure
 
 ### Main file
 
