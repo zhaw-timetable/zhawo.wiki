@@ -1,18 +1,23 @@
-## Content
+## Content  <!-- omit in toc -->
 
-- [Projekt Arbeit](#projekt-arbeit)
 - [Set Up](#set-up)
   - [Install Latex](#install-latex)
-  - [Install Latex](#install-markdown-package)
-  - [Install Latex](#vscode-set-up)
+  - [Install markdown package](#install-markdown-package)
+  - [Vscode Set Up](#vscode-set-up)
 - [Latex](#latex)
   - [Main file](#main-file)
   - [Header/Footer](#headerfooter)
   - [Sections](#sections)
+  - [Markdown Files](#markdown-files)
+  - [Images](#images)
+  - [Quotes](#quotes)
+  - [Bibliography](#bibliography)
+  - [Font](#font)
+  - [Include PDF](#include-pdf)
 
-[toc]
 
 <hr>
+
 ## Set Up
 You will need pdflatex and the [markdown package](https://www.overleaf.com/learn/latex/Articles/How_to_write_in_Markdown_on_Overleaf) to edit our documentations.
 
@@ -235,7 +240,7 @@ Chnage Font default = Computer Modern
 Find supported fonts:
 http://www.tug.dk/FontCatalogue/
 
-### Include pdfpages
+### Include PDF
 
 ```latex
 \usepackage{pdfpages}

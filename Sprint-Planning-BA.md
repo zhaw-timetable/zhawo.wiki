@@ -1,4 +1,4 @@
-## Content
+## Content  <!-- omit in toc -->
 
 - [Sprint Planning](#sprint-planning)
   - [Sprint 4](#sprint-4)
@@ -9,6 +9,8 @@
 - [Product Backlog](#product-backlog)
 
 <hr>
+
+## Sprint Planning
 
 ### Sprint 4
 
