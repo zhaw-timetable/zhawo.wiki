@@ -1,3 +1,9 @@
+## Content  <!-- omit in toc -->
+
+- [Surge](#surge)
+- [ZHAW Server](#zhaw-server)
+  - [Setup](#setup)
+
 ## Surge
 
 Install the Surge CLI

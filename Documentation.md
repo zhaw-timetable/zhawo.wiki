@@ -1,5 +1,7 @@
 ## Content  <!-- omit in toc -->
 
+- [Bachelor Arbeit](#bachelor-arbeit)
+- [Projekt Arbeit](#projekt-arbeit)
 - [Set Up](#set-up)
   - [Install Latex](#install-latex)
   - [Install markdown package](#install-markdown-package)
@@ -17,6 +19,11 @@
 
 
 <hr>
+
+## Bachelor Arbeit
+
+
+## Projekt Arbeit
 
 ## Set Up
 You will need pdflatex and the [markdown package](https://www.overleaf.com/learn/latex/Articles/How_to_write_in_Markdown_on_Overleaf) to edit our documentations.
