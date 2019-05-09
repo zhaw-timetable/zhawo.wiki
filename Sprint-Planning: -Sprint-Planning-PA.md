@@ -8,13 +8,6 @@
   - [Sprint 0](#sprint-0)
 - [Product Backlog](#product-backlog)
 
-
-| sdf | sadf |
-| --- | ---- |
-|     |      |
-
-
-
 <hr>
 
 ## Sprint Planning
