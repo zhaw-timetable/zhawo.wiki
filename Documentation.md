@@ -1,16 +1,5 @@
 ## Content
-
-- [Projekt Arbeit](#projekt-arbeit)
-- [Set Up](#set-up)
-  - [Install Latex](#install-latex)
-  - [Install Latex](#install-markdown-package)
-  - [Install Latex](#vscode-set-up)
-- [Latex](#latex)
-  - [Main file](#main-file)
-  - [Header/Footer](#headerfooter)
-  - [Sections](#sections)
-
-[toc]
+<!-- TOC -->autoauto- [Content](#content)auto- [Set Up](#set-up)auto  - [Install Latex](#install-latex)auto  - [Install markdown package](#install-markdown-package)auto  - [Vscode Set Up](#vscode-set-up)auto- [Latex](#latex)auto  - [Main file](#main-file)auto  - [Header/Footer](#headerfooter)auto  - [Sections](#sections)auto  - [Markdown Files](#markdown-files)auto  - [Images](#images)auto  - [Quotes](#quotes)auto  - [Bibliography](#bibliography)auto  - [Font](#font)auto  - [Include pdfpages](#include-pdfpages)autoauto<!-- /TOC -->
 
 <hr>
 ## Set Up
