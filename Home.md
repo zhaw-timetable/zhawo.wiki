@@ -22,8 +22,6 @@ A few features that we are planning to implement:
 
 - Student events: We plan to work with vszhaw to bring more attention to student parties and events, by integrating their event feed into zhawo.
 
-[Back to top](#content)
-
 <hr>
 
 ## Development
@@ -50,8 +48,6 @@ There is an npm script provided in the root folder of this repository to start b
 
 Both backend and frontend are JavaScript stacks. For continous integration we are using Travis CI. For test coverage we are using Codecov. We enforce a consistent coding style with prettier pre-commit hooks.
 
-[Back to top](#content)
-
 <hr>
 
 ## Workflow
@@ -59,7 +55,5 @@ Both backend and frontend are JavaScript stacks. For continous integration we ar
 Product backlog is managed with GitHub issues. All user stories must be labeled correctly with story points. Sprint Planning is done using the GitHub Projects board. For each Sprint, a new Project is added with 3 boards for `ToDo`, `In Progress` and `Done`.
 
 When working on a feature/user story, the developer assigns himself to the issue and moves it from `ToDo` to `In Progress`. Each developed feature is initially on it's own feature branch. The branch is to follow the following naming convention: `feature/{descriptive-name}`. If development of a feature is complete, a pull request onto the `master` branch is made and the code reviewed by a team member whenever possible. After being reviewed the branch can be merged into the `master` branch and the issue can be moved to `Done` on the Sprint board.
-
-[Back to top](#content)
 
 <hr>
