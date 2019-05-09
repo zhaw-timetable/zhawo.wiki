@@ -1,11 +1,11 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/assets/zhawoLogo.png?raw=true" height="200" width="200" />
+</p>
+<hr>
+<p align="center">
   <a href="https://travis-ci.org/zhaw-timetable/zhawo" target="_blank"><img src="https://travis-ci.org/zhaw-timetable/zhawo.svg?branch=master" /></a>
   <a href="https://codecov.io/gh/zhaw-timetable/zhawo" target="_blank"><img src="https://codecov.io/gh/zhaw-timetable/zhawo/branch/master/graph/badge.svg" /></a>
   <a href="https://github.com/prettier/prettier" target="_blank"><img src="https://img.shields.io/badge/code_style-prettier-ff69b4.svg" /></a>
-</p>
-    <hr>
-  <p align="center">
-  <img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/assets/zhawoLogo.png?raw=true" height="200" width="200" />
 </p>
 
 ## About
