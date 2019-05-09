@@ -121,7 +121,7 @@ Planned user stories could be implemented. Some time was also used for design re
 
 #### Burndown
 
-<img src="burndown/burndown_sprint_1_ba_001.jpg?raw=true" height=400 />
+<img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/burndown/burndown_sprint_1_ba_001.jpg?raw=true" height=400 />
 
 <hr>
 
