@@ -1,6 +1,41 @@
+## Set Up Visual Studio Code
+
+To get the the most out of JSDoc with Visual Studio Code, you need to do some setup. In Visual Studio Code, go to Preferences > Settings and add the following line to your user configuration:
+
+`"javascript.implicitProjectConfig.checkJs": true`
+
+With plain JavaScript this will give you some basic IntelliSense and flag type errors with red squiggles underneath.
+Hovering over the flagged type error will popup an explanation of the problem.
+
+## jsdoc-to-markdown
+
+This is the most lightweight way to add the task - no additional task-running software required. First:
+
+`$ npm install jsdoc-to-markdown --save-dev`
+
+Then, in the "scripts" section of package.json, add a docs task. For example:
+
+```
+{
+  "scripts": {
+    "docs": "jsdoc2md lib/*.js > api.md"
+  }
+}
+```
+
+Now, project documentation is generated like so:
+```
+$ npm run docs
+```
+
+
+## Cheatsheet
+
+Vscode generates basic structure: `/**`
+
 Author: https://devhints.io/jsdoc
 
-## Functions
+### Functions
 
 /**
  * This is a function.
@@ -17,7 +52,7 @@ function foo(n) { return n }
 
 See: http://usejsdoc.org/index.html
 
-## Types
+### Types
 
 @param {string=} n 	Optional
 @param {string} [n] 	Optional
@@ -29,7 +64,7 @@ See: http://usejsdoc.org/index.html
 
 See: http://usejsdoc.org/tags-type.html
 
-## Variables
+### Variables
 
 /**
  * @type {number}
@@ -61,7 +96,7 @@ function play (song) {
 
 See: http://usejsdoc.org/tags-typedef.html
 
-## Importing types
+### Importing types
 
 /**
  * @typedef {import('./Foo').default} Bar
@@ -75,7 +110,7 @@ function test(x) { }
 
 This syntax is TypeScript-specific.
 
-## Other keywords
+### Other keywords
 
 /**
  * @throws {FooException}
@@ -87,7 +122,7 @@ This syntax is TypeScript-specific.
  * @class
  */
 
-## Renaming
+### Renaming
 
 /*
  * @alias Foo.bar
