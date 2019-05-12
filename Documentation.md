@@ -16,6 +16,8 @@
   - [Bibliography](#bibliography)
   - [Font](#font)
   - [Include PDF](#include-pdf)
+- [Wiki](#wiki)
+  - [Github Wiki Sidebar](#github-wiki-sidebar)
 
 
 <hr>
@@ -281,3 +283,26 @@ To insert a range of pages, say pages 9 through 13, use:
 ```latex
 \includepdf[pages={9-13}, pagecommand={}]{external.pdf}
 ```
+
+
+## Wiki
+
+Todo: add more
+
+Clone this wiki locally
+
+`https://github.com/zhaw-timetable/zhawo.wiki.git`
+
+### Github Wiki Sidebar
+
+`https://www.npmjs.com/package/github-wiki-sidebar`
+
+Usage
+
+`github-wiki-sidebar --git-push`
+
+Multi-level menus based on the user-defined category separator: `:`
+
+Example
+
+`Workflow:-Sprint-Planning-BA.md`
