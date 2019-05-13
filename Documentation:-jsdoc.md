@@ -1,4 +1,16 @@
-## Set Up Visual Studio Code
+## Content  <!-- omit in toc -->
+
+- [Set Up](#set-up)
+- [jsdoc-to-markdown](#jsdoc-to-markdown)
+- [Cheatsheet](#cheatsheet)
+  - [Functions](#functions)
+  - [Types](#types)
+  - [Variables](#variables)
+  - [Typedef](#typedef)
+  - [Importing types](#importing-types)
+  - [Other keywords](#other-keywords)
+
+## Set Up
 
 To get the the most out of JSDoc with Visual Studio Code, you need to do some setup. In Visual Studio Code, go to Preferences > Settings and add the following line to your user configuration:
 
@@ -31,12 +43,15 @@ $ npm run docs
 
 ## Cheatsheet
 
+todo : make own
+
 Vscode generates basic structure: `/**`
 
 Author: https://devhints.io/jsdoc
 
 ### Functions
 
+```
 /**
  * This is a function.
  *
@@ -49,11 +64,13 @@ Author: https://devhints.io/jsdoc
  */
 
 function foo(n) { return n }
+```
 
 See: http://usejsdoc.org/index.html
 
 ### Types
 
+```
 @param {string=} n 	Optional
 @param {string} [n] 	Optional
 @param {(string\|number)} n 	Multiple types
@@ -61,11 +78,13 @@ See: http://usejsdoc.org/index.html
 @param {...string} n 	Repeatable arguments
 @param {string} [n="hi"] 	Optional with default
 @param {string[]} n 	Array of strings
+```
 
 See: http://usejsdoc.org/tags-type.html
 
 ### Variables
 
+```
 /**
  * @type {number}
  */
@@ -75,9 +94,11 @@ var FOO = 1
  * @const {number}
  */
 const FOO = 1
+```
 
-Typedef
+### Typedef
 
+```
 /**
  * A song
  * @typedef {Object} Song
@@ -93,11 +114,13 @@ Typedef
 
 function play (song) {
 }
+```
 
 See: http://usejsdoc.org/tags-typedef.html
 
 ### Importing types
 
+```
 /**
  * @typedef {import('./Foo').default} Bar
  */
@@ -107,11 +130,13 @@ See: http://usejsdoc.org/tags-typedef.html
  */
 
 function test(x) { }
+```
 
 This syntax is TypeScript-specific.
 
 ### Other keywords
 
+```
 /**
  * @throws {FooException}
  * @private
@@ -121,12 +146,15 @@ This syntax is TypeScript-specific.
  * @function
  * @class
  */
+ ```
 
 ### Renaming
 
+```
 /*
  * @alias Foo.bar
  * @name Foo.bar
  */
+ ```
 
 Prefer alias over name. See: http://usejsdoc.org/tags-alias.html

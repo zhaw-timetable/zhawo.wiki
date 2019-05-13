@@ -11,6 +11,9 @@ Welcome to the ZHAWo Wiki.
 
 The latest release version of this project can be found here: [Latest release](https://github.com/zhaw-timetable/zhawo/releases/tag/v1)
 
-For more Development information see [Development](https://github.com/zhaw-timetable/zhawo/wiki/Devolpment).
+For more Development information see [Development](https://github.com/zhaw-timetable/zhawo/wiki/Development).
 
 For information on our workflow during this project see [Workflow](https://github.com/zhaw-timetable/zhawo/wiki/Workflow)
+
+
+todo: add links to the diff cheatsheets

@@ -295,9 +295,7 @@ sudo systemctl enable nginx
 
 ### Set up automatic certificate renewal
 
-```
-TODO
-```
+todo
 
 ### Links
 
