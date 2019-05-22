@@ -1,8 +1,8 @@
 ## Content  <!-- omit in toc -->
 
 - [Set Up](#set-up)
-- [Cheatshe](#cheatshe)
+- [Cheatsheet](#cheatsheet)
 
 ## Set Up
 
-## Cheatshe
+## Cheatsheet

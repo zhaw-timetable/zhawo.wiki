@@ -1,7 +1,7 @@
 ## Content  <!-- omit in toc -->
 
 - [Set Up](#set-up)
-- [jsdoc-to-markdown](#jsdoc-to-markdown)
+  - [jsdoc-to-markdown](#jsdoc-to-markdown)
 - [Cheatsheet](#cheatsheet)
   - [Functions](#functions)
   - [Types](#types)
@@ -9,8 +9,12 @@
   - [Typedef](#typedef)
   - [Importing types](#importing-types)
   - [Other keywords](#other-keywords)
+  - [React](#react)
+- [References](#references)
 
 ## Set Up
+
+todo: add link to author
 
 To get the the most out of JSDoc with Visual Studio Code, you need to do some setup. In Visual Studio Code, go to Preferences > Settings and add the following line to your user configuration:
 
@@ -19,7 +23,7 @@ To get the the most out of JSDoc with Visual Studio Code, you need to do some se
 With plain JavaScript this will give you some basic IntelliSense and flag type errors with red squiggles underneath.
 Hovering over the flagged type error will popup an explanation of the problem.
 
-## jsdoc-to-markdown
+### jsdoc-to-markdown
 
 This is the most lightweight way to add the task - no additional task-running software required. First:
 
@@ -158,3 +162,11 @@ This syntax is TypeScript-specific.
  ```
 
 Prefer alias over name. See: http://usejsdoc.org/tags-alias.html
+
+### React
+
+https://react-styleguidist.js.org/docs/documenting.html
+
+## References
+
+https://devhints.io/jsdoc
