@@ -1,35 +1,24 @@
 ## Content  <!-- omit in toc -->
 
 - [Overview](#overview)
+- [CampusInfoAdapter : <code>object</code>](#campusinfoadapter--codeobjectcode)
+  - [CampusInfoAdapter.exports.getScheduleResource(route, name, startDate, days) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetscheduleresourceroute-name-startdate-days--codepromisecode)
+  - [CampusInfoAdapter.exports.getPossibleNames(route) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetpossiblenamesroute--codepromisecode)
+  - [CampusInfoAdapter.exports.getFacilities() ⇒ <code>Promise</code>](#campusinfoadapterexportsgetfacilities--codepromisecode)
+  - [CampusInfoAdapter.exports.getMensaResource(facilityId, date) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetmensaresourcefacilityid-date--codepromisecode)
+  - [CampusInfoAdapter.filterMenuPlansByFacilityId(menuPlans, facilityId) ⇒](#campusinfoadapterfiltermenuplansbyfacilityidmenuplans-facilityid-)
+- [Objects](#objects)
 - [Functions](#functions)
+- [VszhawAdapter : <code>object</code>](#vszhawadapter--codeobjectcode)
+- [getVszhawRSS() ⇒ <code>Promise</code>](#getvszhawrss--codepromisecode)
+- [getVszhawEvents() ⇒ <code>Promise</code>](#getvszhawevents--codepromisecode)
 - [Constants](#constants)
-- [setCurrentUser](#setcurrentuser)
-- [getPossibleNames](#getpossiblenames)
-- [toggleDrawer](#toggledrawer)
-- [logout](#logout)
-- [changeTheme](#changetheme)
-- [setDayView](#setdayview)
-- [setViewState](#setviewstate)
-- [getViewState](#getviewstate)
-- [Constants](#constants-1)
-- [getAllMensas](#getallmensas)
-- [getMenuPlan](#getmenuplan)
-- [swipeRight](#swiperight)
-- [swipeLeft](#swipeleft)
-- [gotoDay](#gotoday)
-- [Constants](#constants-2)
-- [fetchFreeRoomData](#fetchfreeroomdata)
-- [getFreeRoomsByTime](#getfreeroomsbytime)
-- [changeFloor](#changefloor)
-- [Constants](#constants-3)
-- [getSchedule](#getschedule)
-- [swipeRight](#swiperight-1)
-- [swipeLeft](#swipeleft-1)
-- [gotoDay](#gotoday-1)
-- [clearSearch](#clearsearch)
-- [Constants](#constants-4)
-- [getVszhawFeed](#getvszhawfeed)
-- [getVszhawEvents](#getvszhawevents)
+- [Functions](#functions-1)
+- [createFreeRoomsJson](#createfreeroomsjson)
+- [defaultSlots](#defaultslots)
+- [createFreeRoomsObject() ⇒](#createfreeroomsobject-)
+- [logToFile](#logtofile)
+- [toRes(res, [status])](#toresres-status)
 
 ## Overview
 
@@ -41,305 +30,223 @@ The backend consists of the following modules:
 - **REST API adapter**: Handles HTTP fetch requests to the CampusInfo API.
 - **RSS feed adapter**: Handles fetching of RSS feed from vszhaw.
 
+
+<a name="CampusInfoAdapter"></a>
+
+## CampusInfoAdapter : <code>object</code>
+Functions that handle all communication with CampusInfo Api.
+
+**Kind**: global namespace  
+
+- [Overview](#overview)
+- [CampusInfoAdapter : <code>object</code>](#campusinfoadapter--codeobjectcode)
+  - [CampusInfoAdapter.exports.getScheduleResource(route, name, startDate, days) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetscheduleresourceroute-name-startdate-days--codepromisecode)
+  - [CampusInfoAdapter.exports.getPossibleNames(route) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetpossiblenamesroute--codepromisecode)
+  - [CampusInfoAdapter.exports.getFacilities() ⇒ <code>Promise</code>](#campusinfoadapterexportsgetfacilities--codepromisecode)
+  - [CampusInfoAdapter.exports.getMensaResource(facilityId, date) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetmensaresourcefacilityid-date--codepromisecode)
+  - [CampusInfoAdapter.filterMenuPlansByFacilityId(menuPlans, facilityId) ⇒](#campusinfoadapterfiltermenuplansbyfacilityidmenuplans-facilityid-)
+- [Objects](#objects)
+- [Functions](#functions)
+- [VszhawAdapter : <code>object</code>](#vszhawadapter--codeobjectcode)
+- [getVszhawRSS() ⇒ <code>Promise</code>](#getvszhawrss--codepromisecode)
+- [getVszhawEvents() ⇒ <code>Promise</code>](#getvszhawevents--codepromisecode)
+- [Constants](#constants)
+- [Functions](#functions-1)
+- [createFreeRoomsJson](#createfreeroomsjson)
+- [defaultSlots](#defaultslots)
+- [createFreeRoomsObject() ⇒](#createfreeroomsobject-)
+- [logToFile](#logtofile)
+- [toRes(res, [status])](#toresres-status)
+
+<a name="CampusInfoAdapter.exports.getScheduleResource"></a>
+
+### CampusInfoAdapter.exports.getScheduleResource(route, name, startDate, days) ⇒ <code>Promise</code>
+Async Function that gets schedule for a given user starting at start date and for the given amount of days from the Campus Api.
+
+**Kind**: static method of [<code>CampusInfoAdapter</code>](#CampusInfoAdapter)  
+**Returns**: <code>Promise</code> - On success the promise will be resolved with a JSON object.<br>
+On error the promise will be rejected with an { status: 404 }.  
+
+| Param     | Type                | Description   |
+| --------- | ------------------- | ------------- |
+| route     | <code>string</code> |               |
+| name      | <code>string</code> |               |
+| startDate | <code>Date</code>   |               |
+| days      | <code>number</code> | (default = 7) |
+
+<a name="CampusInfoAdapter.exports.getPossibleNames"></a>
+
+### CampusInfoAdapter.exports.getPossibleNames(route) ⇒ <code>Promise</code>
+Async Function that get all the possible name for a given group (route) from the Campus Api.
+
+**Kind**: static method of [<code>CampusInfoAdapter</code>](#CampusInfoAdapter)  
+**Returns**: <code>Promise</code> - On success the promise will be resolved with a JSON object.<br>
+On error the promise will be rejected.  
+
+| Param | Type                | Description                    |
+| ----- | ------------------- | ------------------------------ |
+| route | <code>string</code> | (lecturers / rooms / students) |
+
+<a name="CampusInfoAdapter.exports.getFacilities"></a>
+
+### CampusInfoAdapter.exports.getFacilities() ⇒ <code>Promise</code>
+Async Function that gets a list of all the Mensa Facilities from the Campus Api.
+
+**Kind**: static method of [<code>CampusInfoAdapter</code>](#CampusInfoAdapter)  
+**Returns**: <code>Promise</code> - On success the promise will be resolved with a JSON object.<br>
+On error the promise will be rejected.  
+<a name="CampusInfoAdapter.exports.getMensaResource"></a>
+
+### CampusInfoAdapter.exports.getMensaResource(facilityId, date) ⇒ <code>Promise</code>
+Async Function that gets Mensa menus for a given facility from the Campus Api.
+
+**Kind**: static method of [<code>CampusInfoAdapter</code>](#CampusInfoAdapter)  
+**Returns**: <code>Promise</code> - On success the promise will be resolved with a JSON object.<br>
+On error the promise will be rejected.  
+
+| Param      | Type                |
+| ---------- | ------------------- |
+| facilityId | <code>number</code> |
+| date       | <code>Date</code>   |
+
+<a name="CampusInfoAdapter.filterMenuPlansByFacilityId"></a>
+
+### CampusInfoAdapter.filterMenuPlansByFacilityId(menuPlans, facilityId) ⇒
+Function that filters a given list of menu plans for a facilityId.
+
+**Kind**: static method of [<code>CampusInfoAdapter</code>](#CampusInfoAdapter)  
+**Returns**: Menu Plan  
+
+| Param      | Type            |
+| ---------- | --------------- |
+| menuPlans  | <code>\*</code> |
+| facilityId | <code>\*</code> |
+
+
+## Objects
+
+<dl>
+<dt><a href="#VszhawAdapter">VszhawAdapter</a> : <code>object</code></dt>
+<dd><p>Functions that handle all communication with the vszhaw webpage</p>
+</dd>
+</dl>
+
 ## Functions
 
-## Constants
-
 <dl>
-<dt><a href="#setCurrentUser">setCurrentUser</a></dt>
-<dd><p>Dispatches action to set a specific user as the current global user
-requries username and type (student, teacher)</p>
+<dt><a href="#getVszhawRSS">getVszhawRSS()</a> ⇒ <code>Promise</code></dt>
+<dd><p>Async Function that reads rss feed from vszhaw.ch</p>
 </dd>
-<dt><a href="#getPossibleNames">getPossibleNames</a></dt>
-<dd><p>Dispatches action to make API call to fetch all Usernames</p>
-</dd>
-<dt><a href="#toggleDrawer">toggleDrawer</a></dt>
-<dd><p>Dispatches action to toggle Drawer State in Store</p>
-</dd>
-<dt><a href="#logout">logout</a></dt>
-<dd><p>Dispatches action to remove current global user and remove View State from DB</p>
-</dd>
-<dt><a href="#changeTheme">changeTheme</a></dt>
-<dd><p>Dispatches action to set a global theme
-requries theme type (darkTheme,lightTheme)</p>
-</dd>
-<dt><a href="#setDayView">setDayView</a></dt>
-<dd><p>Dispatches action to set if dayview or not (=weekview)</p>
-</dd>
-<dt><a href="#setViewState">setViewState</a></dt>
-<dd><p>Dispatches action to set current ViewState</p>
-</dd>
-<dt><a href="#getViewState">getViewState</a></dt>
-<dd><p>Dispatches action to read saved ViewSate from idb and sets it as current ViewState</p>
+<dt><a href="#getVszhawEvents">getVszhawEvents()</a> ⇒ <code>Promise</code></dt>
+<dd><p>Async Function that gets all vszhaw events for the current month.</p>
 </dd>
 </dl>
 
-<a name="setCurrentUser"></a>
+<a name="VszhawAdapter"></a>
 
-## setCurrentUser
-Dispatches action to set a specific user as the current global user
-requries username and type (student, teacher)
+## VszhawAdapter : <code>object</code>
+Functions that handle all communication with the vszhaw webpage
 
-**Kind**: global constant  
+**Kind**: global namespace  
+<a name="getVszhawRSS"></a>
 
-| Param | Type |
-| --- | --- |
-| name | <code>string</code> | 
-| type | <code>string</code> | 
+## getVszhawRSS() ⇒ <code>Promise</code>
+Async Function that reads rss feed from vszhaw.ch
 
-<a name="getPossibleNames"></a>
-
-## getPossibleNames
-Dispatches action to make API call to fetch all Usernames
-
-**Kind**: global constant  
-<a name="toggleDrawer"></a>
-
-## toggleDrawer
-Dispatches action to toggle Drawer State in Store
-
-**Kind**: global constant  
-<a name="logout"></a>
-
-## logout
-Dispatches action to remove current global user and remove View State from DB
-
-**Kind**: global constant  
-<a name="changeTheme"></a>
-
-## changeTheme
-Dispatches action to set a global theme
-requries theme type (darkTheme,lightTheme)
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| value | <code>string</code> | 
-
-<a name="setDayView"></a>
-
-## setDayView
-Dispatches action to set if dayview or not (=weekview)
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| value | <code>boolean</code> | 
-
-<a name="setViewState"></a>
-
-## setViewState
-Dispatches action to set current ViewState
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| value | <code>number</code> | 
-
-<a name="getViewState"></a>
-
-## getViewState
-Dispatches action to read saved ViewSate from idb and sets it as current ViewState
-
-**Kind**: global constant  
-
-## Constants
-
-<dl>
-<dt><a href="#getAllMensas">getAllMensas</a></dt>
-<dd><p>Dispatches action to make API call to fetch all mensas</p>
-</dd>
-<dt><a href="#getMenuPlan">getMenuPlan</a></dt>
-<dd><p>Dispatches action to get menuplan for specific facility on specific date</p>
-</dd>
-<dt><a href="#swipeRight">swipeRight</a></dt>
-<dd><p>Dispatches action to perform swipe right</p>
-</dd>
-<dt><a href="#swipeLeft">swipeLeft</a></dt>
-<dd><p>Dispatches action to perform swipe left</p>
-</dd>
-<dt><a href="#gotoDay">gotoDay</a></dt>
-<dd><p>Dispatches action to navigate to a specific targetDate</p>
-</dd>
-</dl>
-
-<a name="getAllMensas"></a>
-
-## getAllMensas
-Dispatches action to make API call to fetch all mensas
-
-**Kind**: global constant  
-<a name="getMenuPlan"></a>
-
-## getMenuPlan
-Dispatches action to get menuplan for specific facility on specific date
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| facilityId | <code>string</code> | 
-| facilityName | <code>string</code> | 
-| date | <code>Date</code> | 
-
-<a name="swipeRight"></a>
-
-## swipeRight
-Dispatches action to perform swipe right
-
-**Kind**: global constant  
-<a name="swipeLeft"></a>
-
-## swipeLeft
-Dispatches action to perform swipe left
-
-**Kind**: global constant  
-<a name="gotoDay"></a>
-
-## gotoDay
-Dispatches action to navigate to a specific targetDate
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| targetDate | <code>Date</code> | 
-
-
-## Constants
-
-<dl>
-<dt><a href="#fetchFreeRoomData">fetchFreeRoomData</a></dt>
-<dd><p>Dispatches action to make API call to fetch free room data</p>
-</dd>
-<dt><a href="#getFreeRoomsByTime">getFreeRoomsByTime</a></dt>
-<dd><p>Dispatches action to get free rooms by time between parameters for
-startTime and endTime</p>
-</dd>
-<dt><a href="#changeFloor">changeFloor</a></dt>
-<dd><p>Dispatches action to change selected floor</p>
-</dd>
-</dl>
-
-<a name="fetchFreeRoomData"></a>
-
-## fetchFreeRoomData
-Dispatches action to make API call to fetch free room data
-
-**Kind**: global constant  
-<a name="getFreeRoomsByTime"></a>
-
-## getFreeRoomsByTime
-Dispatches action to get free rooms by time between parameters for
-startTime and endTime
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| startTime | <code>string</code> | 
-| endTime | <code>string</code> | 
-
-<a name="changeFloor"></a>
-
-## changeFloor
-Dispatches action to change selected floor
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| selectedFloor | <code>string</code> | 
-
-
-## Constants
-
-<dl>
-<dt><a href="#getSchedule">getSchedule</a></dt>
-<dd><p>Dispatches action to get Schedule for user
-Differentiates between logged in user and user in search</p>
-</dd>
-<dt><a href="#swipeRight">swipeRight</a></dt>
-<dd><p>Dispatches action to perform swipe right</p>
-</dd>
-<dt><a href="#swipeLeft">swipeLeft</a></dt>
-<dd><p>Dispatches action to perform swipe left</p>
-</dd>
-<dt><a href="#gotoDay">gotoDay</a></dt>
-<dd><p>Dispatches action to set current view day in store</p>
-</dd>
-<dt><a href="#clearSearch">clearSearch</a></dt>
-<dd><p>Dispatches action to clear current search from store</p>
-</dd>
-</dl>
-
-<a name="getSchedule"></a>
-
-## getSchedule
-Dispatches action to get Schedule for user
-Differentiates between logged in user and user in search
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| route | <code>string</code> | 
-| name | <code>string</code> | 
-| startDate | <code>string</code> | 
-
-<a name="swipeRight"></a>
-
-## swipeRight
-Dispatches action to perform swipe right
-
-**Kind**: global constant  
-<a name="swipeLeft"></a>
-
-## swipeLeft
-Dispatches action to perform swipe left
-
-**Kind**: global constant  
-<a name="gotoDay"></a>
-
-## gotoDay
-Dispatches action to set current view day in store
-
-**Kind**: global constant  
-
-| Param | Type |
-| --- | --- |
-| targetDate | <code>Date</code> | 
-
-<a name="clearSearch"></a>
-
-## clearSearch
-Dispatches action to clear current search from store
-
-**Kind**: global constant  
-
-## Constants
-
-<dl>
-<dt><a href="#getVszhawFeed">getVszhawFeed</a></dt>
-<dd><p>Dispatches action to make api call to get vszhaw rss feed</p>
-</dd>
-<dt><a href="#getVszhawEvents">getVszhawEvents</a></dt>
-<dd><p>Dispatches action to make api request to get next zszhaw event</p>
-</dd>
-</dl>
-
-<a name="getVszhawFeed"></a>
-
-## getVszhawFeed
-Dispatches action to make api call to get vszhaw rss feed
-
-**Kind**: global constant  
+**Kind**: global function  
+**Returns**: <code>Promise</code> - On success the promise will be resolved with a list of articles.  
 <a name="getVszhawEvents"></a>
 
-## getVszhawEvents
-Dispatches action to make api request to get next zszhaw event
+## getVszhawEvents() ⇒ <code>Promise</code>
+Async Function that gets all vszhaw events for the current month.
+
+**Kind**: global function  
+**Returns**: <code>Promise</code> - On success the promise will be resolved with an array.  
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Constants
+
+<dl>
+<dt><a href="#createFreeRoomsJson">createFreeRoomsJson</a></dt>
+<dd><p>Async Function that creates new freeRooms Object using createFreeRoomsObject and then writes it to a json file.</p>
+</dd>
+<dt><a href="#defaultSlots">defaultSlots</a></dt>
+<dd><p>Default slots</p>
+</dd>
+</dl>
+
+## Functions
+
+<dl>
+<dt><a href="#createFreeRoomsObject">createFreeRoomsObject()</a> ⇒</dt>
+<dd><p>Async Function that creates a Object that contains all free Rooms for current day.</p>
+</dd>
+</dl>
+
+<a name="createFreeRoomsJson"></a>
+
+## createFreeRoomsJson
+Async Function that creates new freeRooms Object using createFreeRoomsObject and then writes it to a json file.
 
 **Kind**: global constant  
+<a name="defaultSlots"></a>
+
+## defaultSlots
+Default slots
+
+**Kind**: global constant  
+<a name="createFreeRoomsObject"></a>
+
+## createFreeRoomsObject() ⇒
+Async Function that creates a Object that contains all free Rooms for current day.
+
+**Kind**: global function  
+**Returns**: Object containing all free Rooms  
+
+
+<a name="logToFile"></a>
+
+## logToFile
+Function used to write to log file.
+
+**Kind**: global constant  
+
+| Param | Type                |
+| ----- | ------------------- |
+| file  | <code>string</code> |
+| text  | <code>string</code> |
+
+
+
+<a name="toRes"></a>
+
+## toRes(res, [status])
+Creates a callback that proxies node callback style arguments to an Express Response object.
+
+**Kind**: global function  
+
+| Param    | Type                          | Default          | Description                    |
+| -------- | ----------------------------- | ---------------- | ------------------------------ |
+| res      | <code>express.Response</code> |                  | Express HTTP Response          |
+| [status] | <code>number</code>           | <code>200</code> | Status code to send on success |
+
+**Example**  
+```js
+list(req, res) {
+			collection.find({}, toRes(res));
+		}
+```
+
+
+
