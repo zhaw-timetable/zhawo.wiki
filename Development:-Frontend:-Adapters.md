@@ -1,4 +1,3 @@
-# Adapters
 
 <a name="IdbAdapter"></a>
 
@@ -105,34 +104,58 @@ Async function that removes saved ViewState from idb
 
 **Kind**: instance method of [<code>IdbAdapter</code>](#IdbAdapter)  
 
+## Objects
+
+<dl>
+<dt><a href="#ZhawoAdapter">ZhawoAdapter</a> : <code>object</code></dt>
+<dd></dd>
+</dl>
+
 ## ZHAWo Adapeter
 Contains functions that handle everything ZHAW
 
-<a name="getMensaResource"></a>
+<a name="ZhawoAdapter"></a>
 
-## getMensaResource(facilityId, date)
+## ZhawoAdapter : <code>object</code>
+**Kind**: global namespace  
+
+* [ZhawoAdapter](#ZhawoAdapter) : <code>object</code>
+    * [.exports.getMensaResource(facilityId, date)](#ZhawoAdapter.exports.getMensaResource)
+    * [.exports.getAllMensas()](#ZhawoAdapter.exports.getAllMensas)
+    * [.exports.getScheduleResource(route, name, startDate, rangeAroundDate)](#ZhawoAdapter.exports.getScheduleResource)
+    * [.exports.convertSchedule(schedule)](#ZhawoAdapter.exports.convertSchedule)
+    * [.exports.resolveOverlaps(schedule)](#ZhawoAdapter.exports.resolveOverlaps)
+    * [.exports.getPossibleNames()](#ZhawoAdapter.exports.getPossibleNames)
+    * [.exports.getFreeRoomsJson()](#ZhawoAdapter.exports.getFreeRoomsJson)
+    * [.exports.convertFreeRooms(freeRooms)](#ZhawoAdapter.exports.convertFreeRooms)
+    * [.exports.getVszhawEvents()](#ZhawoAdapter.exports.getVszhawEvents)
+    * [.exports.handleError(err, url)](#ZhawoAdapter.exports.handleError)
+
+<a name="ZhawoAdapter.exports.getMensaResource"></a>
+
+### ZhawoAdapter.exports.getMensaResource(facilityId, date)
 Function that make Api call to get Mensa Info for specified mensa
 
-**Kind**: global function  
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
 
 | Param | Type |
 | --- | --- |
 | facilityId | <code>number</code> | 
 | date | <code>string</code> | 
 
-<a name="getAllMensas"></a>
+<a name="ZhawoAdapter.exports.getAllMensas"></a>
 
-## getAllMensas()
-Function that make api call to get all mensa facilities
+### ZhawoAdapter.exports.getAllMensas()
+Function that make api call to get all mensa facilities.
 
-**Kind**: global function  
-<a name="getScheduleResource"></a>
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
+<a name="ZhawoAdapter.exports.getScheduleResource"></a>
 
-## getScheduleResource(route, name, startDate, rangeAroundDate)
+### ZhawoAdapter.exports.getScheduleResource(route, name, startDate, rangeAroundDate)
 Function that gets week schedule for specified user
 to improve loading time it also loads weeks around specified start date
 
-**Kind**: global function  
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
 
 | Param | Type |
 | --- | --- |
@@ -141,54 +164,72 @@ to improve loading time it also loads weeks around specified start date
 | startDate | <code>Date</code> | 
 | rangeAroundDate | <code>number</code> | 
 
-<a name="convertSchedule"></a>
+<a name="ZhawoAdapter.exports.convertSchedule"></a>
 
-## convertSchedule(schedule)
+### ZhawoAdapter.exports.convertSchedule(schedule)
 Function to make rendering of multiple events in the same slot possible, also helps with coordinating which schedules to fetch from the api and allows for nice event indicators in Week Navigation and Month
 
 Receives schedule for exactly one week
 
-**Kind**: global function  
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
 
 | Param | Type |
 | --- | --- |
 | schedule | <code>\*</code> | 
 
-<a name="resolveOverlaps"></a>
+<a name="ZhawoAdapter.exports.resolveOverlaps"></a>
 
-## resolveOverlaps(schedule)
+### ZhawoAdapter.exports.resolveOverlaps(schedule)
 Function that rebuilds schedule to resolve resolveOverlaps
 returns new schedule
 
-**Kind**: global function  
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
 
 | Param | Type |
 | --- | --- |
 | schedule | <code>\*</code> | 
 
-<a name="getPossibleNames"></a>
+<a name="ZhawoAdapter.exports.getPossibleNames"></a>
 
-## getPossibleNames()
-Function makes api call to get all possible user names
+### ZhawoAdapter.exports.getPossibleNames()
+Function makes api call to get all possible user names.
 
-**Kind**: global function  
-<a name="getFreeRoomsJson"></a>
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
+<a name="ZhawoAdapter.exports.getFreeRoomsJson"></a>
 
-## getFreeRoomsJson()
+### ZhawoAdapter.exports.getFreeRoomsJson()
 Async Function that makes an api call to get all the Free rooms for the current day.
-returns array containing all the time slots and the free rooms in said time slot
+returns array containing all the time slots and the free rooms in said time slot.
 
-**Kind**: global function  
-<a name="convertFreeRooms"></a>
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
+<a name="ZhawoAdapter.exports.convertFreeRooms"></a>
 
-## convertFreeRooms(freeRooms)
+### ZhawoAdapter.exports.convertFreeRooms(freeRooms)
 Function that converts freeRooms Object to an array.
 
-**Kind**: global function  
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
 
 | Param | Type |
 | --- | --- |
 | freeRooms | <code>\*</code> | 
+
+<a name="ZhawoAdapter.exports.getVszhawEvents"></a>
+
+### ZhawoAdapter.exports.getVszhawEvents()
+Function that makes api call to get next vszhaw event.
+
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
+<a name="ZhawoAdapter.exports.handleError"></a>
+
+### ZhawoAdapter.exports.handleError(err, url)
+Function used output errors of api calls
+
+**Kind**: static method of [<code>ZhawoAdapter</code>](#ZhawoAdapter)  
+
+| Param | Type |
+| --- | --- |
+| err | <code>\*</code> | 
+| url | <code>string</code> | 
 
 <a name="getVszhawFeed"></a>
 
@@ -196,21 +237,3 @@ Function that converts freeRooms Object to an array.
 Function that makes api call to get vszhaw feed
 
 **Kind**: global function  
-<a name="getVszhawEvents"></a>
-
-## getVszhawEvents()
-Function that makes api call to get next vszhaw event
-
-**Kind**: global function  
-<a name="handleError"></a>
-
-## handleError(err, url)
-Function used output errors of api calls
-
-**Kind**: global function  
-
-| Param | Type |
-| --- | --- |
-| err | <code>\*</code> | 
-| url | <code>string</code> | 
-
