@@ -243,10 +243,10 @@ Creates a callback that proxies node callback style arguments to an Express Resp
 | [status] | <code>number</code>           | <code>200</code> | Status code to send on success |
 
 **Example**  
-```js
+```javascript
 list(req, res) {
 			collection.find({}, toRes(res));
-		}
+}
 ```
 
 

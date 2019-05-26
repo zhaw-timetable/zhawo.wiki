@@ -1,10 +1,6 @@
-## Content  <!-- omit in toc -->
+## Font
 
-- [Overview](#overview)
-
-## Mockups
-
-todo: add mocks
+Roboto: [https://fonts.google.com/specimen/Roboto](https://fonts.google.com/specimen/Roboto)
 
 ## Colors
 
@@ -21,8 +17,8 @@ todo: add mocks
 - **divider-color**:        rgba(255,255,255, 0.12)
 - **background-color**:   var(--primary-color-light)
 
-
 ### Light Theme
+
 - **primary-color-dark**:     #303F9F
 - **primary-color**:          #3F51B5
 - **primary-color-light**:    #C5CAE9
@@ -33,5 +29,3 @@ todo: add mocks
 - **hint-text-color**:        rgba(33,33,33, 0.5)
 - **divider-color**:          #BDBDBD
 - **background-color**:      #FFFFFF
-
-
