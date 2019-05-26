@@ -10,15 +10,15 @@
 The frontend is a PWA that was built using:
 
 - React to build eusable components with JSX.
-  - [Components]([https://link](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Containers))
+  - [Components](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Containers)
 - Flux  To handle the application data.
   - [Actions](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Actions)
   - [Stores](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Stores)
 - Adapters to comunicate with Backend API
-  -[Adapters](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Adapters)
+  - [Adapters](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Adapters)
 
 - Service Worker to cache all data received from HTTP fetch requests and to allow users to install ZHAWo as a Progressive Web App (PWA).
-  -[Service Worker](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-ServiceWorker)
+  - [Service Worker](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-ServiceWorker)
 
 
 ## React
