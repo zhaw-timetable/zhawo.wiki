@@ -175,6 +175,7 @@ Async Function that gets all vszhaw events for the current month.
 
 
 
+
 ## Constants
 
 <dl>
