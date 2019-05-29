@@ -22,18 +22,18 @@ Set up domain, fix bugs in roomsearch, various enhancements
 
 #### User stories
 
-- [ ] **4 SP** US - As a user I want to see upcoming vszhaw events (f.ex. next party)
-- [ ] **1 SP** Task - Set up domain name for ZHAW prod serverr
-- [ ] **1 SP** US35 - As a user I want to see until when a room is unoccupied
-- [ ] **3 SP** US36 - As a user I want to filter my search to only show rooms that are unoccupied for at least x hours/minutes
+- [x] **4 SP** US - As a user I want to see upcoming vszhaw events (f.ex. next party)
+- [x] **1 SP** Task - Set up domain name for ZHAW prod serverr
+- [x] **1 SP** US35 - As a user I want to see until when a room is unoccupied
+- [x] **3 SP** US36 - As a user I want to filter my search to only show rooms that are unoccupied for at least x hours/minutes
 
 #### Decisions
 
-- ...
+- Will start to use jsdoc to document functions. Serves as a soft type safety system in combination with Visual Studio Code linting.
 
 #### Review
 
-...
+We were able to finish implementing all the user stories related to our four primary functions. This was the final full development sprint in the scope of this project. Coming weeks will focus on writing documentation, improving unit tests and refactoring.
 
 <hr>
 
