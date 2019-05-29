@@ -114,13 +114,13 @@ Async Function that gets all vszhaw events for the current month.
 ## createFreeRoomsJson
 Async Function that creates new freeRooms Object using createFreeRoomsObject and then writes it to a json file.
 
-**Kind**: global constant  
+  
 <a name="defaultSlots"></a>
 
 ### defaultSlots
 Default slots
 
-**Kind**: global constant  
+  
 <a name="createFreeRoomsObject"></a>
 
 ### createFreeRoomsObject() ⇒
@@ -135,7 +135,7 @@ Async Function that creates a Object that contains all free Rooms for current da
 ### logToFile
 Function used to write to log file.
 
-**Kind**: global constant  
+  
 
 | Param | Type                |
 | ----- | ------------------- |

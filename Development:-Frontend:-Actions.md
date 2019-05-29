@@ -37,7 +37,7 @@
 Dispatches action to set a specific user as the current global user
 requries username and type (student, teacher)
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -49,26 +49,26 @@ requries username and type (student, teacher)
 ### getPossibleNames
 Dispatches action to make API call to fetch all Usernames
 
-**Kind**: global constant  
+  
 <a name="toggleDrawer"></a>
 
 ### toggleDrawer
 Dispatches action to toggle Drawer State in Store
 
-**Kind**: global constant  
+  
 <a name="logout"></a>
 
 ### logout
 Dispatches action to remove current global user and remove View State from DB
 
-**Kind**: global constant  
+  
 <a name="changeTheme"></a>
 
 ### changeTheme
 Dispatches action to set a global theme
 requries theme type (darkTheme,lightTheme)
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -79,7 +79,7 @@ requries theme type (darkTheme,lightTheme)
 ### setDayView
 Dispatches action to set if dayview or not (=weekview)
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -90,7 +90,7 @@ Dispatches action to set if dayview or not (=weekview)
 ### setViewState
 Dispatches action to set current ViewState
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -101,7 +101,7 @@ Dispatches action to set current ViewState
 ### getViewState
 Dispatches action to read saved ViewSate from idb and sets it as current ViewState
 
-**Kind**: global constant  
+  
 
 ## Mensa Actions
 
@@ -110,13 +110,13 @@ Dispatches action to read saved ViewSate from idb and sets it as current ViewSta
 ### getAllMensas
 Dispatches action to make API call to fetch all mensas
 
-**Kind**: global constant  
+  
 <a name="getMenuPlan"></a>
 
 ### getMenuPlan
 Dispatches action to get menuplan for specific facility on specific date
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -129,19 +129,19 @@ Dispatches action to get menuplan for specific facility on specific date
 ### swipeRight
 Dispatches action to perform swipe right
 
-**Kind**: global constant  
+  
 <a name="swipeLeft"></a>
 
 ### swipeLeft
 Dispatches action to perform swipe left
 
-**Kind**: global constant  
+  
 <a name="gotoDay"></a>
 
 ### gotoDay
 Dispatches action to navigate to a specific targetDate
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -155,14 +155,14 @@ Dispatches action to navigate to a specific targetDate
 ### fetchFreeRoomData
 Dispatches action to make API call to fetch free room data
 
-**Kind**: global constant  
+  
 <a name="getFreeRoomsByTime"></a>
 
 ### getFreeRoomsByTime
 Dispatches action to get free rooms by time between parameters for
 startTime and endTime
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -174,7 +174,7 @@ startTime and endTime
 ### changeFloor
 Dispatches action to change selected floor
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -189,7 +189,7 @@ Dispatches action to change selected floor
 Dispatches action to get Schedule for user
 Differentiates between logged in user and user in search
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -202,19 +202,19 @@ Differentiates between logged in user and user in search
 ### swipeRight
 Dispatches action to perform swipe right
 
-**Kind**: global constant  
+  
 <a name="swipeLeft"></a>
 
 ### swipeLeft
 Dispatches action to perform swipe left
 
-**Kind**: global constant  
+  
 <a name="gotoDay"></a>
 
 ### gotoDay
 Dispatches action to set current view day in store
 
-**Kind**: global constant  
+  
 
 | Param | Type |
 | --- | --- |
@@ -225,7 +225,7 @@ Dispatches action to set current view day in store
 ### clearSearch
 Dispatches action to clear current search from store
 
-**Kind**: global constant  
+  
 
 ## VsZhaw Actions
 
@@ -234,10 +234,10 @@ Dispatches action to clear current search from store
 ### getVszhawFeed
 Dispatches action to make api call to get vszhaw rss feed
 
-**Kind**: global constant  
+  
 <a name="getVszhawEvents"></a>
 
 ### getVszhawEvents
 Dispatches action to make api request to get next zszhaw event
 
-**Kind**: global constant  
+  
