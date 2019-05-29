@@ -14,7 +14,7 @@
 
 ### Sprint 4
 
-**(Thu 18 Apr - Thu 3 May 2019)**
+**(Thu 18 Apr - Thu 2 May 2019)**
 
 #### Goals
 
