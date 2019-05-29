@@ -36,6 +36,10 @@ Set up domain, fix bugs in roomsearch, various enhancements
 
 We were able to finish implementing all the user stories related to our four primary functions. This was the final full development sprint in the scope of this project. Coming weeks will focus on writing documentation, improving unit tests and refactoring.
 
+#### Burndown
+
+<img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/burndown/burndown_sprint_4_ba_001.jpg?raw=true" height=400 />
+
 <hr>
 
 ### Sprint 3
@@ -65,6 +69,10 @@ Finish RoomSearch Interface, set up server, rework design
 
 Tasks and bugfixes could be implemented. ZHAW production server was set up and should allow us to more easily distribute and collect feedback for application (no 30 second delay to wake up from sleep). There is a bug/inconsitencies with SVG floorplans -> 2 related userstories will only be marked completed in next sprint when issues are resolved, but are mostly done.
 
+#### Burndown
+
+<img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/burndown/burndown_sprint_3_ba_001.jpg?raw=true" height=400 />
+
 <hr>
 
 
@@ -86,11 +94,15 @@ Improve test coverage, create SVGs of floorplans and display unoccupied rooms, m
 
 #### Decisions
 
-- Burndown charts will not be added to the repository for future sprints, since focus will be more on deployment and bug fixes / enhancements
+- ..
 
 #### Review
 
 Planned userstories could be implemented. No changes to approach necessary. Since most important user stories from vision are implemented / planned, we will switch to more tasks and enhancements in future sprints.
+
+#### Burndown
+
+<img src="https://raw.githubusercontent.com/zhaw-timetable/zhawo/master/docs/burndown/burndown_sprint_2_ba_001.jpg?raw=true" height=400 />
 
 <hr>
 
