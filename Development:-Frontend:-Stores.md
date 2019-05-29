@@ -44,7 +44,6 @@
 - [VszhawStore](#vszhawstore)
   - [Values](#values-4)
   - [vszhawStore.handleActions(action)](#vszhawstorehandleactionsaction)
-- [FluxAction : <code>Object</code>](#fluxaction--codeobjectcode)
 
 ## GlobalStore
 Global Flux Store
