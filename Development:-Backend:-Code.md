@@ -13,7 +13,6 @@
 	- [defaultSlots](#defaultslots)
 	- [createFreeRoomsObject() ⇒](#createfreeroomsobject-)
 	- [logToFile](#logtofile)
-	- [toRes(res, [status])](#toresres-status)
 
 <a name="CampusInfoAdapter"></a>
 
@@ -142,24 +141,3 @@ Function used to write to log file.
 | ----- | ------------------- |
 | file  | <code>string</code> |
 | text  | <code>string</code> |
-
-
-
-<a name="toRes"></a>
-
-### toRes(res, [status])
-Creates a callback that proxies node callback style arguments to an Express Response object.
-
-**Kind**: global function  
-
-| Param    | Type                          | Default          | Description                    |
-| -------- | ----------------------------- | ---------------- | ------------------------------ |
-| res      | <code>express.Response</code> |                  | Express HTTP Response          |
-| [status] | <code>number</code>           | <code>200</code> | Status code to send on success |
-
-**Example**  
-```javascript
-list(req, res) {
-			collection.find({}, toRes(res));
-}
-```
