@@ -9,7 +9,7 @@
 ## Overview
 The frontend is a PWA that was built using:
 
-- React to build eusable components with JSX.
+- React to build reusable components with JSX.
   - [Components](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Containers)
 - Flux  To handle the application data.
   - [Actions](https://github.com/zhaw-timetable/zhawo/wiki/Development%3A-Frontend%3A-Actions)

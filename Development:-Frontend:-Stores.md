@@ -35,18 +35,18 @@ Global Flux Store
 
 **Kind**: global class  
 
-* [GlobalStore](#GlobalStore)
-    * [.handleActions(action)](#GlobalStore+handleActions)
-    * [.initializeStore()](#GlobalStore+initializeStore)
-    * [.setTheme(value)](#GlobalStore+setTheme)
-    * [.getUserFromDB()](#GlobalStore+getUserFromDB)
-    * [.getThemeFromDB()](#GlobalStore+getThemeFromDB)
-    * [.setThemeInDB()](#GlobalStore+setThemeInDB)
-    * [.setCurrentUser()](#GlobalStore+setCurrentUser)
-    * [.removeCurrentUser()](#GlobalStore+removeCurrentUser)
-    * [.setViewStateInDB()](#GlobalStore+setViewStateInDB)
-    * [.getViewStateFromDB()](#GlobalStore+getViewStateFromDB)
-    * [.removeViewStateFromDB()](#GlobalStore+removeViewStateFromDB)
+### Values
+
+| Name | Inital Value |
+| --- | --- |
+|theme | 'lightTheme'|
+|currentUser | ''|
+|currentUserType | ''|
+|possibleNames | []|
+|possibleLoginNames | []|
+|drawerOpen | false|
+|isDayView | true|
+|viewState | 0|
 
 <a name="GlobalStore+handleActions"></a>
 
@@ -135,15 +135,19 @@ Flux Store MensaStore
 
 **Kind**: global class  
 
-* [MensaStore](#MensaStore)
-    * [.handleActions(action)](#MensaStore+handleActions)
-    * [.createDisplayWeek(date)](#MensaStore+createDisplayWeek) ⇒ <code>Array.&lt;Date&gt;</code>
-    * [.convertSunday(date)](#MensaStore+convertSunday) ⇒ <code>Date</code>
-    * [.updateMenu(isNewFacility)](#MensaStore+updateMenu)
-    * [.findCurrentMenuDay()](#MensaStore+findCurrentMenuDay) ⇒ <code>Object</code>
-    * [.doSwipeLeft()](#MensaStore+doSwipeLeft)
-    * [.doSwipeRight()](#MensaStore+doSwipeRight)
-    * [.handleError(err)](#MensaStore+handleError)
+### Values
+| Name | Inital Value |
+| --- | --- |
+|allMensas | []|
+|selectedMensaId | ''|
+|selectedMensaName | ''|
+|currentMenuPlan | null|
+|currentMenuDay | null|
+|currentDate | new Date()|
+|displayDay | this.currentDate|
+|displayStartOfWeek | startOfWeek(this.displayDay)|
+|displayWeek | this.createDisplayWeek(this.displayDay)|
+|emptyMenuMessage | ''|
 
 <a name="MensaStore+handleActions"></a>
 
@@ -229,14 +233,14 @@ Flux Store RoomSearchStore
 
 **Kind**: global class  
 
-* [RoomSearchStore](#RoomSearchStore)
-    * [.handleActions(action)](#RoomSearchStore+handleActions)
-    * [.fetchFreeRoomData()](#RoomSearchStore+fetchFreeRoomData) ⇒ <code>Promise.&lt;Array.&lt;Floor&gt;&gt;</code>
-    * [.getCurrentFreeRooms(startTime, endTime, currentFreeRooms)](#RoomSearchStore+getCurrentFreeRooms)
-    * [.getCommonElements(array1, array2)](#RoomSearchStore+getCommonElements) ⇒ <code>Array.&lt;string&gt;</code>
-    * [.getTimeSlotsBetweenTimes(startTime, endTime)](#RoomSearchStore+getTimeSlotsBetweenTimes) ⇒ <code>Array.&lt;number&gt;</code>
-    * [.getBuildingFloors(selectedFloor)](#RoomSearchStore+getBuildingFloors) ⇒ <code>Array.&lt;JSX.Element&gt;</code>
-    * [.handleError(err)](#RoomSearchStore+handleError)
+### Values
+| Name | Inital Value |
+| --- | --- |
+|allRooms | []|
+|currentFreeRooms | []|
+|currentBuildingFloors | []|
+|currentFloor | 'SOE'|
+|allFloors | {SOE: SOE,TB2: TB2,TB3: TB3,TB4: TB4,TB5: TB5,TB6: TB6,TE2: TE2,TE3: TE3,TE4: TE4,TE5: TE5,TE6: TE6,TH2: TH2,TH3: TH3,TH4: TH4,TH5: TH5,TL2: TL2,TL3: TL3,TL4: TL4,TP2: TP2,TP4: TP4}|
 
 <a name="RoomSearchStore+handleActions"></a>
 
@@ -317,3 +321,122 @@ Handles errors
 | Param | Type |
 | --- | --- |
 | err | <code>Error</code> | 
+
+<a name="ScheduleStore"></a>
+
+## ScheduleStore
+Schedule Flux Store
+
+**Kind**: global class
+
+### Values
+| Name | Inital Value |
+| --- | --- |
+|currentAction|''|
+|currentDate|this.getCurrentDate()|
+|slots|defaultSlots|
+|displayDay|this.currentDate|
+|displayWeek|this.createDisplayWeek(this.displayDay)|
+|displayMonth|this.createDisplayMonth(this.displayDay)|
+|currentSearch|''|
+|schedule|null|
+|scheduleForCurrentUser|null|
+|scheduleForSearchUser|null|
+
+<a name="ScheduleStore+initializeStore"></a>
+
+### scheduleStore.initializeStore()
+Functions sets default values for variables
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+<a name="ScheduleStore+clearStore"></a>
+
+### scheduleStore.clearStore()
+Functions resets all variables in store
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+<a name="ScheduleStore+createDisplayWeek"></a>
+
+### scheduleStore.createDisplayWeek(date)
+Function that creates array for the week of the given date
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+
+| Param | Type |
+| --- | --- |
+| date | <code>\*</code> |
+
+<a name="ScheduleStore+createDisplayMonth"></a>
+
+### scheduleStore.createDisplayMonth(date)
+Function that creates array for the month of the given date
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+
+| Param | Type |
+| --- | --- |
+| date | <code>\*</code> |
+
+<a name="ScheduleStore+getCurrentDate"></a>
+
+### scheduleStore.getCurrentDate()
+Function that return the current day unless its a sunday (by using convertSunday)
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+<a name="ScheduleStore+convertSunday"></a>
+
+### scheduleStore.convertSunday(date)
+Function that returns current day unless is Sunday, then return Monday after
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+
+| Param | Type |
+| --- | --- |
+| date | <code>Date</code> |
+
+<a name="ScheduleStore+handleActions"></a>
+
+### scheduleStore.handleActions(action)
+Function that is called after action is dispatched
+Uses switch to filter actions
+
+**Kind**: instance method of [<code>ScheduleStore</code>](#ScheduleStore)
+
+| Param | Type |
+| --- | --- |
+| action | [<code>FluxAction</code>](#FluxAction) |
+
+## VszhawStore
+Vszhaw Flux Store
+
+**Kind**: global class
+
+### Values
+| Name | Inital Value |
+| --- | --- |
+|feed|''|
+|events|[]|
+<a name="VszhawStore+handleActions"></a>
+
+### vszhawStore.handleActions(action)
+Function that is called after action is dispatched
+Uses switch to filter actions
+
+**Kind**: instance method of [<code>VszhawStore</code>](#VszhawStore)
+
+| Param | Type |
+| --- | --- |
+| action | [<code>FluxAction</code>](#FluxAction) |
+
+<a name="FluxAction"></a>
+
+## FluxAction : <code>Object</code>
+A flux action with a type and optional payload
+
+**Kind**: global typedef
+**Properties**
+
+| Name | Type |
+| --- | --- |
+| type | <code>string</code> |
+| [payload] | <code>Object</code> |
