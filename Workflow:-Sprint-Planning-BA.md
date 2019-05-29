@@ -30,6 +30,7 @@ Set up domain, fix bugs in roomsearch, various enhancements
 #### Decisions
 
 - Will start to use jsdoc to document functions. Serves as a soft type safety system in combination with Visual Studio Code linting.
+- In addition to the official BA document, GitHub wiki will serve as more detailed documentation on code, workflow, deployment etc.
 
 #### Review
 
