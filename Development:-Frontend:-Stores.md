@@ -1,6 +1,7 @@
 ## Content  <!-- omit in toc -->
 
 - [GlobalStore](#globalstore)
+  - [Values](#values)
   - [globalStore.handleActions(action)](#globalstorehandleactionsaction)
   - [globalStore.initializeStore()](#globalstoreinitializestore)
   - [globalStore.setTheme(value)](#globalstoresetthemevalue)
@@ -13,6 +14,7 @@
   - [globalStore.getViewStateFromDB()](#globalstoregetviewstatefromdb)
   - [globalStore.removeViewStateFromDB()](#globalstoreremoveviewstatefromdb)
 - [MensaStore](#mensastore)
+  - [Values](#values-1)
   - [mensaStore.handleActions(action)](#mensastorehandleactionsaction)
   - [mensaStore.createDisplayWeek(date) ⇒ <code>Array.&lt;Date&gt;</code>](#mensastorecreatedisplayweekdate--codearrayltdategtcode)
   - [mensaStore.convertSunday(date) ⇒ <code>Date</code>](#mensastoreconvertsundaydate--codedatecode)
@@ -22,6 +24,7 @@
   - [mensaStore.doSwipeRight()](#mensastoredoswiperight)
   - [mensaStore.handleError(err)](#mensastorehandleerrorerr)
 - [RoomSearchStore](#roomsearchstore)
+  - [Values](#values-2)
   - [roomSearchStore.handleActions(action)](#roomsearchstorehandleactionsaction)
   - [roomSearchStore.fetchFreeRoomData() ⇒ <code>Promise.&lt;Array.&lt;Floor&gt;&gt;</code>](#roomsearchstorefetchfreeroomdata--codepromiseltarrayltfloorgtgtcode)
   - [roomSearchStore.getCurrentFreeRooms(startTime, endTime, currentFreeRooms)](#roomsearchstoregetcurrentfreeroomsstarttime-endtime-currentfreerooms)
@@ -29,6 +32,19 @@
   - [roomSearchStore.getTimeSlotsBetweenTimes(startTime, endTime) ⇒ <code>Array.&lt;number&gt;</code>](#roomsearchstoregettimeslotsbetweentimesstarttime-endtime--codearrayltnumbergtcode)
   - [roomSearchStore.getBuildingFloors(selectedFloor) ⇒ <code>Array.&lt;JSX.Element&gt;</code>](#roomsearchstoregetbuildingfloorsselectedfloor--codearrayltjsxelementgtcode)
   - [roomSearchStore.handleError(err)](#roomsearchstorehandleerrorerr)
+- [ScheduleStore](#schedulestore)
+  - [Values](#values-3)
+  - [scheduleStore.initializeStore()](#schedulestoreinitializestore)
+  - [scheduleStore.clearStore()](#schedulestoreclearstore)
+  - [scheduleStore.createDisplayWeek(date)](#schedulestorecreatedisplayweekdate)
+  - [scheduleStore.createDisplayMonth(date)](#schedulestorecreatedisplaymonthdate)
+  - [scheduleStore.getCurrentDate()](#schedulestoregetcurrentdate)
+  - [scheduleStore.convertSunday(date)](#schedulestoreconvertsundaydate)
+  - [scheduleStore.handleActions(action)](#schedulestorehandleactionsaction)
+- [VszhawStore](#vszhawstore)
+  - [Values](#values-4)
+  - [vszhawStore.handleActions(action)](#vszhawstorehandleactionsaction)
+- [FluxAction : <code>Object</code>](#fluxaction--codeobjectcode)
 
 ## GlobalStore
 Global Flux Store
@@ -427,16 +443,3 @@ Uses switch to filter actions
 | Param | Type |
 | --- | --- |
 | action | [<code>FluxAction</code>](#FluxAction) |
-
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> |
-| [payload] | <code>Object</code> |
