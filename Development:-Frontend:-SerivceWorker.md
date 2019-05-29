@@ -2,7 +2,7 @@ The service worker was made with the help of [Workbox](https://developers.google
 
 (See [Get Started With Workbox For Webpack](https://developers.google.com/web/tools/workbox/guides/codelabs/webpack))
 
-Our additional settings:
+Our additional settings: (found in service-worker.js)
 
 ```javascript
 // these options encourage the ServiceWorkers to get in there fast

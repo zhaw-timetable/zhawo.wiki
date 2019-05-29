@@ -1,3 +1,28 @@
+## Content  <!-- omit in toc -->
+
+- [IdbAdapter](#idbadapter)
+  - [idbAdapter.getDBInstance()](#idbadaptergetdbinstance)
+  - [idbAdapter.getDBTransaction(dbInstance, accessMode)](#idbadaptergetdbtransactiondbinstance-accessmode)
+  - [idbAdapter.getUser()](#idbadaptergetuser)
+  - [idbAdapter.getTheme()](#idbadaptergettheme)
+  - [idbAdapter.setTheme(theme)](#idbadaptersetthemetheme)
+  - [idbAdapter.setUser(name, type)](#idbadaptersetusername-type)
+  - [idbAdapter.removeUser()](#idbadapterremoveuser)
+  - [idbAdapter.setViewState(value)](#idbadaptersetviewstatevalue)
+  - [idbAdapter.getViewState()](#idbadaptergetviewstate)
+  - [idbAdapter.removeViewState()](#idbadapterremoveviewstate)
+- [ZHAWo Adapeter](#zhawo-adapeter)
+  - [ZhawoAdapter.exports.getMensaResource(facilityId, date)](#zhawoadapterexportsgetmensaresourcefacilityid-date)
+  - [ZhawoAdapter.exports.getAllMensas()](#zhawoadapterexportsgetallmensas)
+  - [ZhawoAdapter.exports.getScheduleResource(route, name, startDate, rangeAroundDate)](#zhawoadapterexportsgetscheduleresourceroute-name-startdate-rangearounddate)
+  - [ZhawoAdapter.exports.convertSchedule(schedule)](#zhawoadapterexportsconvertscheduleschedule)
+  - [ZhawoAdapter.exports.resolveOverlaps(schedule)](#zhawoadapterexportsresolveoverlapsschedule)
+  - [ZhawoAdapter.exports.getPossibleNames()](#zhawoadapterexportsgetpossiblenames)
+  - [ZhawoAdapter.exports.getFreeRoomsJson()](#zhawoadapterexportsgetfreeroomsjson)
+  - [ZhawoAdapter.exports.convertFreeRooms(freeRooms)](#zhawoadapterexportsconvertfreeroomsfreerooms)
+  - [ZhawoAdapter.exports.getVszhawEvents()](#zhawoadapterexportsgetvszhawevents)
+  - [ZhawoAdapter.exports.handleError(err, url)](#zhawoadapterexportshandleerrorerr-url)
+- [getVszhawFeed()](#getvszhawfeed)
 
 <a name="IdbAdapter"></a>
 
@@ -5,18 +30,6 @@
 Adapter used to interact with idb
 
 **Kind**: global class  
-
-* [IdbAdapter](#IdbAdapter)
-    * [.getDBInstance()](#IdbAdapter+getDBInstance)
-    * [.getDBTransaction(dbInstance, accessMode)](#IdbAdapter+getDBTransaction)
-    * [.getUser()](#IdbAdapter+getUser)
-    * [.getTheme()](#IdbAdapter+getTheme)
-    * [.setTheme(theme)](#IdbAdapter+setTheme)
-    * [.setUser(name, type)](#IdbAdapter+setUser)
-    * [.removeUser()](#IdbAdapter+removeUser)
-    * [.setViewState(value)](#IdbAdapter+setViewState)
-    * [.getViewState()](#IdbAdapter+getViewState)
-    * [.removeViewState()](#IdbAdapter+removeViewState)
 
 <a name="IdbAdapter+getDBInstance"></a>
 
@@ -104,32 +117,11 @@ Async function that removes saved ViewState from idb
 
 **Kind**: instance method of [<code>IdbAdapter</code>](#IdbAdapter)  
 
-## Objects
-
-<dl>
-<dt><a href="#ZhawoAdapter">ZhawoAdapter</a> : <code>object</code></dt>
-<dd></dd>
-</dl>
-
 ## ZHAWo Adapeter
 Contains functions that handle everything ZHAW
 
 <a name="ZhawoAdapter"></a>
 
-## ZhawoAdapter : <code>object</code>
-**Kind**: global namespace  
-
-* [ZhawoAdapter](#ZhawoAdapter) : <code>object</code>
-    * [.exports.getMensaResource(facilityId, date)](#ZhawoAdapter.exports.getMensaResource)
-    * [.exports.getAllMensas()](#ZhawoAdapter.exports.getAllMensas)
-    * [.exports.getScheduleResource(route, name, startDate, rangeAroundDate)](#ZhawoAdapter.exports.getScheduleResource)
-    * [.exports.convertSchedule(schedule)](#ZhawoAdapter.exports.convertSchedule)
-    * [.exports.resolveOverlaps(schedule)](#ZhawoAdapter.exports.resolveOverlaps)
-    * [.exports.getPossibleNames()](#ZhawoAdapter.exports.getPossibleNames)
-    * [.exports.getFreeRoomsJson()](#ZhawoAdapter.exports.getFreeRoomsJson)
-    * [.exports.convertFreeRooms(freeRooms)](#ZhawoAdapter.exports.convertFreeRooms)
-    * [.exports.getVszhawEvents()](#ZhawoAdapter.exports.getVszhawEvents)
-    * [.exports.handleError(err, url)](#ZhawoAdapter.exports.handleError)
 
 <a name="ZhawoAdapter.exports.getMensaResource"></a>
 

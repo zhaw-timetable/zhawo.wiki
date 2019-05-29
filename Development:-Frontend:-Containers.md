@@ -1,3 +1,128 @@
+## Content  <!-- omit in toc -->
+
+- [AppBarContainer ⇐ <code>Component</code>](#appbarcontainer--codecomponentcode)
+  - [appBarContainer.toggleDrawer](#appbarcontainertoggledrawer)
+- [BottomNavContainer ⇐ <code>Component</code>](#bottomnavcontainer--codecomponentcode)
+  - [new BottomNavContainer()](#new-bottomnavcontainer)
+  - [BottomNavContainer.updateViewState](#bottomnavcontainerupdateviewstate)
+- [DrawerContainer ⇐ <code>Component</code>](#drawercontainer--codecomponentcode)
+  - [new DrawerContainer()](#new-drawercontainer)
+  - [DrawerContainer.toggleDrawer](#drawercontainertoggledrawer)
+  - [DrawerContainer.handleDrawer](#drawercontainerhandledrawer)
+- [DrawerNav ⇐ <code>Component</code>](#drawernav--codecomponentcode)
+  - [new DrawerNav()](#new-drawernav)
+- [DrawerOptions ⇐ <code>Component</code>](#draweroptions--codecomponentcode)
+  - [new DrawerOptions()](#new-draweroptions)
+  - [DrawerOptions.logout](#draweroptionslogout)
+  - [DrawerOptions.handleThemeSwitchChange](#draweroptionshandlethemeswitchchange)
+  - [DrawerOptions.handleThemeChanged](#draweroptionshandlethemechanged)
+  - [DrawerOptions.handleViewChanged](#draweroptionshandleviewchanged)
+  - [DrawerOptions.handleViewSwitchChange](#draweroptionshandleviewswitchchange)
+- [LoginContainer ⇐ <code>Component</code>](#logincontainer--codecomponentcode)
+  - [new LoginContainer()](#new-logincontainer)
+  - [LoginContainer.login](#logincontainerlogin)
+  - [LoginContainer.getCurrentViewPath](#logincontainergetcurrentviewpath)
+- [LoginSearch ⇐ <code>Component</code>](#loginsearch--codecomponentcode)
+  - [new LoginSearch()](#new-loginsearch)
+  - [loginSearch.componentDidMount()](#loginsearchcomponentdidmount)
+  - [LoginSearch.loadPossibleNames](#loginsearchloadpossiblenames)
+  - [LoginSearch.refreshPossibleLoginNames](#loginsearchrefreshpossibleloginnames)
+  - [LoginSearch.handleSuggestionsFetchRequested](#loginsearchhandlesuggestionsfetchrequested)
+  - [LoginSearch.handleSuggestionsClearRequested](#loginsearchhandlesuggestionsclearrequested)
+  - [LoginSearch.handleChange](#loginsearchhandlechange)
+  - [LoginSearch.handleKeyDown](#loginsearchhandlekeydown)
+  - [LoginSearch.loginUser](#loginsearchloginuser)
+  - [LoginSearch.getSuggestions](#loginsearchgetsuggestions)
+  - [LoginSearch.getSuggestionValue](#loginsearchgetsuggestionvalue)
+  - [LoginSearch.onSuggestionSelected](#loginsearchonsuggestionselected)
+- [MensaContainer ⇐ <code>Component</code>](#mensacontainer--codecomponentcode)
+  - [new MensaContainer()](#new-mensacontainer)
+  - [MensaContainer.onSwipeStart](#mensacontaineronswipestart)
+  - [MensaContainer.onSwipeMove](#mensacontaineronswipemove)
+  - [MensaContainer.onSwipeEnd](#mensacontaineronswipeend)
+- [MensaContextMenu ⇐ <code>Component</code>](#mensacontextmenu--codecomponentcode)
+  - [new MensaContextMenu()](#new-mensacontextmenu)
+  - [MensaContextMenu.handleMensasLoaded](#mensacontextmenuhandlemensasloaded)
+  - [MensaContextMenu.handleClick](#mensacontextmenuhandleclick)
+  - [MensaContextMenu.handleClose](#mensacontextmenuhandleclose)
+  - [MensaContextMenu.getMenuPlan](#mensacontextmenugetmenuplan)
+  - [MensaContextMenu.handleGoToTodayClick](#mensacontextmenuhandlegototodayclick)
+- [MensaNavigationWeek ⇐ <code>Component</code>](#mensanavigationweek--codecomponentcode)
+  - [new MensaNavigationWeek()](#new-mensanavigationweek)
+  - [MensaNavigationWeek.refreshNavigation](#mensanavigationweekrefreshnavigation)
+  - [MensaNavigationWeek.handleDateClick](#mensanavigationweekhandledateclick)
+  - [MensaNavigationWeek.handleWeekBackClick](#mensanavigationweekhandleweekbackclick)
+  - [MensaNavigationWeek.handleWeekForwardClick](#mensanavigationweekhandleweekforwardclick)
+- [MenuPlan ⇐ <code>Component</code>](#menuplan--codecomponentcode)
+  - [new MenuPlan()](#new-menuplan)
+  - [MenuPlan.handleMenuPlanChanged](#menuplanhandlemenuplanchanged)
+- [NotFoundContainer ⇐ <code>Component</code>](#notfoundcontainer--codecomponentcode)
+  - [new NotFoundContainer()](#new-notfoundcontainer)
+- [RoomSearchContainer ⇐ <code>Component</code>](#roomsearchcontainer--codecomponentcode)
+  - [new RoomSearchContainer()](#new-roomsearchcontainer)
+  - [RoomSearchContainer.setFreeRooms](#roomsearchcontainersetfreerooms)
+  - [RoomSearchContainer.setFloor](#roomsearchcontainersetfloor)
+  - [RoomSearchContainer.setRoomBackground](#roomsearchcontainersetroombackground)
+  - [RoomSearchContainer.handleSearchClick](#roomsearchcontainerhandlesearchclick)
+  - [RoomSearchContainer.handleTimeChange](#roomsearchcontainerhandletimechange)
+  - [RoomSearchContainer.handleFloorClick](#roomsearchcontainerhandlefloorclick)
+- [Schedule ⇐ <code>Component</code>](#schedule--codecomponentcode)
+  - [new Schedule()](#new-schedule)
+  - [Schedule.toggleMonthView](#scheduletogglemonthview)
+  - [Schedule.handleView](#schedulehandleview)
+  - [Schedule.onSwipeStart](#scheduleonswipestart)
+  - [Schedule.onSwipeMove](#scheduleonswipemove)
+  - [Schedule.onSwipeEnd](#scheduleonswipeend)
+- [EventDetailDialog ⇐ <code>Component</code>](#eventdetaildialog--codecomponentcode)
+  - [new EventDetailDialog()](#new-eventdetaildialog)
+- [LessonDay ⇐ <code>Component</code>](#lessonday--codecomponentcode)
+  - [new LessonDay()](#new-lessonday)
+  - [lessonDay.startTimer()](#lessondaystarttimer)
+  - [lessonDay.stopTimer()](#lessondaystoptimer)
+  - [LessonDay.setEvents](#lessondaysetevents)
+  - [LessonDay.refreshSchedule](#lessondayrefreshschedule)
+  - [LessonDay.getTimeSlot](#lessondaygettimeslot)
+  - [LessonDay.handleEventClick](#lessondayhandleeventclick)
+  - [LessonDay.handleCloseEventDetails](#lessondayhandlecloseeventdetails)
+  - [LessonDay.getWeekKey](#lessondaygetweekkey)
+  - [LessonDay.getDayKey](#lessondaygetdaykey)
+  - [LessonDay.checkForVszhawEvent](#lessondaycheckforvszhawevent)
+- [LessonWeek ⇐ <code>Component</code>](#lessonweek--codecomponentcode)
+  - [new LessonWeek()](#new-lessonweek)
+  - [lessonWeek.startTimer()](#lessonweekstarttimer)
+  - [lessonWeek.stopTimer()](#lessonweekstoptimer)
+  - [LessonWeek.setEvents](#lessonweeksetevents)
+  - [LessonWeek.refreshSchedule](#lessonweekrefreshschedule)
+  - [LessonWeek.getTimeSlot](#lessonweekgettimeslot)
+  - [LessonWeek.handleEventClick](#lessonweekhandleeventclick)
+  - [LessonWeek.handleCloseEventDetails](#lessonweekhandlecloseeventdetails)
+  - [LessonWeek.getWeekKey](#lessonweekgetweekkey)
+  - [LessonWeek.checkForVszhawEvent](#lessonweekcheckforvszhawevent)
+- [NavigationWeek ⇐ <code>Component</code>](#navigationweek--codecomponentcode)
+  - [new NavigationWeek()](#new-navigationweek)
+  - [NavigationWeek.refreshNavigation](#navigationweekrefreshnavigation)
+  - [NavigationWeek.handleDateClick](#navigationweekhandledateclick)
+  - [NavigationWeek.handleWeekBackClick](#navigationweekhandleweekbackclick)
+  - [NavigationWeek.handleWeekForwardClick](#navigationweekhandleweekforwardclick)
+- [ScheduleContextMenu ⇐ <code>Component</code>](#schedulecontextmenu--codecomponentcode)
+  - [new ScheduleContextMenu()](#new-schedulecontextmenu)
+  - [ScheduleContextMenu.refreshState](#schedulecontextmenurefreshstate)
+  - [ScheduleContextMenu.handleGoToTodayClick](#schedulecontextmenuhandlegototodayclick)
+  - [ScheduleContextMenu.handleOpen](#schedulecontextmenuhandleopen)
+  - [ScheduleContextMenu.handleClose](#schedulecontextmenuhandleclose)
+  - [ScheduleContextMenu.handleClearSearch](#schedulecontextmenuhandleclearsearch)
+  - [ScheduleContextMenu.refreshPossibleNames](#schedulecontextmenurefreshpossiblenames)
+  - [ScheduleContextMenu.handleSuggestionsFetchRequested](#schedulecontextmenuhandlesuggestionsfetchrequested)
+  - [ScheduleContextMenu.handleSuggestionsClearRequested](#schedulecontextmenuhandlesuggestionsclearrequested)
+  - [ScheduleContextMenu.handleChange](#schedulecontextmenuhandlechange)
+  - [ScheduleContextMenu.handleKeyDown](#schedulecontextmenuhandlekeydown)
+  - [ScheduleContextMenu.handleSearch](#schedulecontextmenuhandlesearch)
+  - [ScheduleContextMenu.getSuggestions](#schedulecontextmenugetsuggestions)
+  - [ScheduleContextMenu.getSuggestionValue](#schedulecontextmenugetsuggestionvalue)
+  - [ScheduleContextMenu.onSuggestionSelected](#schedulecontextmenuonsuggestionselected)
+- [VszhawEvent ⇐ <code>Component</code>](#vszhawevent--codecomponentcode)
+  - [new VszhawEvent()](#new-vszhawevent)
+  - [VszhawEvent.gotoLink](#vszhaweventgotolink)
 
 <a name="AppBarContainer"></a>
 
@@ -5,13 +130,6 @@
 **Kind**: global class  
 **Extends**: <code>Component</code>  
 
-* [AppBarContainer](#AppBarContainer) ⇐ <code>Component</code>
-    * [new AppBarContainer()](#new_AppBarContainer_new)
-    * [.toggleDrawer](#AppBarContainer+toggleDrawer)
-
-<a name="new_AppBarContainer_new"></a>
-
-### new AppBarContainer()
 AppBar Component. Styled in Material design.
 Can be passed children that will desplayed in bar.
 
@@ -191,38 +309,6 @@ Function that pushes view to history so Components can be changed using react ro
 
 **Kind**: static property of [<code>LoginContainer</code>](#LoginContainer)  
 
-## Classes
-
-<dl>
-<dt><a href="#LoginSearch">LoginSearch</a> ⇐ <code>Component</code></dt>
-<dd></dd>
-</dl>
-
-## Functions
-
-<dl>
-<dt><a href="#Input">Input(inputProps)</a></dt>
-<dd><p>Input functional Component.
-Used in Autosuggest.</p>
-</dd>
-<dt><a href="#Suggestion">Suggestion(suggestion, param1)</a></dt>
-<dd><p>Suggestion functional Component
-Displays passed list of suggestion in a Menu List.
-Highlights selected element.</p>
-</dd>
-<dt><a href="#SuggestionsContainer">SuggestionsContainer(options)</a></dt>
-<dd><p>SuggestionsContainer functional Component
-Used to hold and display Suggestions in Autosuggest.</p>
-</dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#User">User</a> : <code>Object</code></dt>
-<dd><p>User Object</p>
-</dd>
-</dl>
 
 <a name="LoginSearch"></a>
 
@@ -353,58 +439,7 @@ return suggestion.
 Function called by Autosuggest on list element selection.
 Login user using loginUser.
 
-**Kind**: static property of [<code>LoginSearch</code>](#LoginSearch)  
-<a name="Input"></a>
-
-## Input(inputProps)
-Input functional Component.
-Used in Autosuggest.
-
-**Kind**: global function  
-
-| Param | Type |
-| --- | --- |
-| inputProps | <code>\*</code> | 
-
-<a name="Suggestion"></a>
-
-## Suggestion(suggestion, param1)
-Suggestion functional Component
-Displays passed list of suggestion in a Menu List.
-Highlights selected element.
-
-**Kind**: global function  
-
-| Param | Type |
-| --- | --- |
-| suggestion | <code>\*</code> | 
-| param1 | <code>\*</code> | 
-
-<a name="SuggestionsContainer"></a>
-
-## SuggestionsContainer(options)
-SuggestionsContainer functional Component
-Used to hold and display Suggestions in Autosuggest.
-
-**Kind**: global function  
-
-| Param | Type |
-| --- | --- |
-| options | <code>\*</code> | 
-
-<a name="User"></a>
-
-## User : <code>Object</code>
-User Object
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| label | <code>string</code> | 
-
+**Kind**: static property of [<code>LoginSearch</code>](#LoginSearch)
 
 <a name="MensaContainer"></a>
 
@@ -445,21 +480,6 @@ Function that swipes by calling swipeRight or swipeLeft action.
 Uses local swipeInX state to decided if the user is swiping left or right.
 
 **Kind**: static property of [<code>MensaContainer</code>](#MensaContainer)  
-
-## Classes
-
-<dl>
-<dt><a href="#MensaContextMenu">MensaContextMenu</a> ⇐ <code>Component</code></dt>
-<dd></dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#Params">Params</a> : <code>Object</code></dt>
-<dd><p>Params Object</p>
-</dd>
-</dl>
 
 <a name="MensaContextMenu"></a>
 
@@ -519,20 +539,7 @@ Function that prevents the default behavior of an element, gets Menu plan for th
 ### MensaContextMenu.handleGoToTodayClick
 Function that prevents the default behavior of an element and uses the gotoDay action to go to current day.
 
-**Kind**: static property of [<code>MensaContextMenu</code>](#MensaContextMenu)  
-<a name="Params"></a>
-
-## Params : <code>Object</code>
-Params Object
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| id | <code>string</code> | 
-| name | <code>string</code> | 
-
+**Kind**: static property of [<code>MensaContextMenu</code>](#MensaContextMenu)
 
 <a name="MensaNavigationWeek"></a>
 
@@ -753,22 +760,6 @@ Used to swipe.
 Event Detail Dialog Component
 Dialog Windows for Events.
 
-
-## Classes
-
-<dl>
-<dt><a href="#LessonDay">LessonDay</a> ⇐ <code>Component</code></dt>
-<dd></dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#slot">slot</a> : <code>Object</code></dt>
-<dd><p>Slot Object</p>
-</dd>
-</dl>
-
 <a name="LessonDay"></a>
 
 ## LessonDay ⇐ <code>Component</code>
@@ -875,35 +866,7 @@ Function will return the given date formatted as YYYY-MM-DD
 ### LessonDay.checkForVszhawEvent
 Function returns the next vszhawEvents, if one exists during current week.
 
-**Kind**: static property of [<code>LessonDay</code>](#LessonDay)  
-<a name="slot"></a>
-
-## slot : <code>Object</code>
-Slot Object
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| endTime | <code>string</code> | 
-| startTime | <code>string</code> | 
-
-
-## Classes
-
-<dl>
-<dt><a href="#LessonWeek">LessonWeek</a> ⇐ <code>Component</code></dt>
-<dd></dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#slot">slot</a> : <code>Object</code></dt>
-<dd><p>Slot Object</p>
-</dd>
-</dl>
+**Kind**: static property of [<code>LessonDay</code>](#LessonDay)
 
 <a name="LessonWeek"></a>
 
@@ -999,21 +962,7 @@ Function will return the first day of the week for the given date.
 ### LessonWeek.checkForVszhawEvent
 Function returns the next vszhawEvents, if one exists during current week.
 
-**Kind**: static property of [<code>LessonWeek</code>](#LessonWeek)  
-<a name="slot"></a>
-
-## slot : <code>Object</code>
-Slot Object
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| endTime | <code>string</code> | 
-| startTime | <code>string</code> | 
-
-
+**Kind**: static property of [<code>LessonWeek</code>](#LessonWeek) 
 
 <a name="NavigationWeek"></a>
 

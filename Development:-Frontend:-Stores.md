@@ -1,21 +1,34 @@
+## Content  <!-- omit in toc -->
 
-## Classes
-
-<dl>
-<dt><a href="#GlobalStore">GlobalStore</a></dt>
-<dd><p>Global Flux Store</p>
-</dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#FluxAction">FluxAction</a> : <code>Object</code></dt>
-<dd><p>A flux action with a type and optional payload</p>
-</dd>
-</dl>
-
-<a name="GlobalStore"></a>
+- [GlobalStore](#globalstore)
+  - [globalStore.handleActions(action)](#globalstorehandleactionsaction)
+  - [globalStore.initializeStore()](#globalstoreinitializestore)
+  - [globalStore.setTheme(value)](#globalstoresetthemevalue)
+  - [globalStore.getUserFromDB()](#globalstoregetuserfromdb)
+  - [globalStore.getThemeFromDB()](#globalstoregetthemefromdb)
+  - [globalStore.setThemeInDB()](#globalstoresetthemeindb)
+  - [globalStore.setCurrentUser()](#globalstoresetcurrentuser)
+  - [globalStore.removeCurrentUser()](#globalstoreremovecurrentuser)
+  - [globalStore.setViewStateInDB()](#globalstoresetviewstateindb)
+  - [globalStore.getViewStateFromDB()](#globalstoregetviewstatefromdb)
+  - [globalStore.removeViewStateFromDB()](#globalstoreremoveviewstatefromdb)
+- [MensaStore](#mensastore)
+  - [mensaStore.handleActions(action)](#mensastorehandleactionsaction)
+  - [mensaStore.createDisplayWeek(date) ⇒ <code>Array.&lt;Date&gt;</code>](#mensastorecreatedisplayweekdate--codearrayltdategtcode)
+  - [mensaStore.convertSunday(date) ⇒ <code>Date</code>](#mensastoreconvertsundaydate--codedatecode)
+  - [mensaStore.updateMenu(isNewFacility)](#mensastoreupdatemenuisnewfacility)
+  - [mensaStore.findCurrentMenuDay() ⇒ <code>Object</code>](#mensastorefindcurrentmenuday--codeobjectcode)
+  - [mensaStore.doSwipeLeft()](#mensastoredoswipeleft)
+  - [mensaStore.doSwipeRight()](#mensastoredoswiperight)
+  - [mensaStore.handleError(err)](#mensastorehandleerrorerr)
+- [RoomSearchStore](#roomsearchstore)
+  - [roomSearchStore.handleActions(action)](#roomsearchstorehandleactionsaction)
+  - [roomSearchStore.fetchFreeRoomData() ⇒ <code>Promise.&lt;Array.&lt;Floor&gt;&gt;</code>](#roomsearchstorefetchfreeroomdata--codepromiseltarrayltfloorgtgtcode)
+  - [roomSearchStore.getCurrentFreeRooms(startTime, endTime, currentFreeRooms)](#roomsearchstoregetcurrentfreeroomsstarttime-endtime-currentfreerooms)
+  - [roomSearchStore.getCommonElements(array1, array2) ⇒ <code>Array.&lt;string&gt;</code>](#roomsearchstoregetcommonelementsarray1-array2--codearrayltstringgtcode)
+  - [roomSearchStore.getTimeSlotsBetweenTimes(startTime, endTime) ⇒ <code>Array.&lt;number&gt;</code>](#roomsearchstoregettimeslotsbetweentimesstarttime-endtime--codearrayltnumbergtcode)
+  - [roomSearchStore.getBuildingFloors(selectedFloor) ⇒ <code>Array.&lt;JSX.Element&gt;</code>](#roomsearchstoregetbuildingfloorsselectedfloor--codearrayltjsxelementgtcode)
+  - [roomSearchStore.handleError(err)](#roomsearchstorehandleerrorerr)
 
 ## GlobalStore
 Global Flux Store
@@ -112,35 +125,8 @@ Function that uses idbAdapter get ViewState that is saved in idb
 Function that uses idbAdapter remove ViewState in idb
 
 **Kind**: instance method of [<code>GlobalStore</code>](#GlobalStore)  
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| [payload] | <code>Object</code> | 
 
 
-## Classes
-
-<dl>
-<dt><a href="#MensaStore">MensaStore</a></dt>
-<dd><p>Flux Store MensaStore</p>
-</dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#FluxAction">FluxAction</a> : <code>Object</code></dt>
-<dd><p>A flux action with a type and optional payload</p>
-</dd>
-</dl>
 
 <a name="MensaStore"></a>
 
@@ -235,45 +221,6 @@ Handles errors
 | Param | Type |
 | --- | --- |
 | err | <code>Error</code> | 
-
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| [payload] | <code>Object</code> | 
-
-
-## Classes
-
-<dl>
-<dt><a href="#RoomSearchStore">RoomSearchStore</a></dt>
-<dd><p>Flux Store RoomSearchStore</p>
-</dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#FluxAction">FluxAction</a> : <code>Object</code></dt>
-<dd><p>A flux action with a type and optional payload</p>
-</dd>
-<dt><a href="#FluxAction">FluxAction</a> : <code>Object</code></dt>
-<dd><p>A flux action with a type and optional payload</p>
-</dd>
-<dt><a href="#Slot">Slot</a> : <code>Object</code></dt>
-<dd><p>Slot containing startTime and endTime as strings</p>
-</dd>
-<dt><a href="#Floor">Floor</a> : <code>Object</code></dt>
-<dd><p>Floor containing slot and free rooms during that slot</p>
-</dd>
-</dl>
 
 <a name="RoomSearchStore"></a>
 
@@ -370,84 +317,3 @@ Handles errors
 | Param | Type |
 | --- | --- |
 | err | <code>Error</code> | 
-
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| [payload] | <code>Object</code> | 
-
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| [payload] | <code>Object</code> | 
-
-<a name="Slot"></a>
-
-## Slot : <code>Object</code>
-Slot containing startTime and endTime as strings
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| startTime | <code>string</code> | 
-| endTime | <code>string</code> | 
-
-<a name="Floor"></a>
-
-## Floor : <code>Object</code>
-Floor containing slot and free rooms during that slot
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| slot | [<code>Slot</code>](#Slot) | 
-| rooms | <code>Array.&lt;string&gt;</code> | 
-
-
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| [payload] | <code>Object</code> | 
-
-
-<a name="FluxAction"></a>
-
-## FluxAction : <code>Object</code>
-A flux action with a type and optional payload
-
-**Kind**: global typedef  
-**Properties**
-
-| Name | Type |
-| --- | --- |
-| type | <code>string</code> | 
-| [payload] | <code>Object</code> | 
-

@@ -1,38 +1,39 @@
+## Content  <!-- omit in toc -->
 
-## Constants
+- [Global Actions](#global-actions)
+  - [setCurrentUser](#setcurrentuser)
+  - [getPossibleNames](#getpossiblenames)
+  - [toggleDrawer](#toggledrawer)
+  - [logout](#logout)
+  - [changeTheme](#changetheme)
+  - [setDayView](#setdayview)
+  - [setViewState](#setviewstate)
+  - [getViewState](#getviewstate)
+- [Mensa Actions](#mensa-actions)
+  - [getAllMensas](#getallmensas)
+  - [getMenuPlan](#getmenuplan)
+  - [swipeRight](#swiperight)
+  - [swipeLeft](#swipeleft)
+  - [gotoDay](#gotoday)
+- [Room Search Actions](#room-search-actions)
+  - [fetchFreeRoomData](#fetchfreeroomdata)
+  - [getFreeRoomsByTime](#getfreeroomsbytime)
+  - [changeFloor](#changefloor)
+- [Schedule Actions](#schedule-actions)
+  - [getSchedule](#getschedule)
+  - [swipeRight](#swiperight-1)
+  - [swipeLeft](#swipeleft-1)
+  - [gotoDay](#gotoday-1)
+  - [clearSearch](#clearsearch)
+- [VsZhaw Actions](#vszhaw-actions)
+  - [getVszhawFeed](#getvszhawfeed)
+  - [getVszhawEvents](#getvszhawevents)
 
-<dl>
-<dt><a href="#setCurrentUser">setCurrentUser</a></dt>
-<dd><p>Dispatches action to set a specific user as the current global user
-requries username and type (student, teacher)</p>
-</dd>
-<dt><a href="#getPossibleNames">getPossibleNames</a></dt>
-<dd><p>Dispatches action to make API call to fetch all Usernames</p>
-</dd>
-<dt><a href="#toggleDrawer">toggleDrawer</a></dt>
-<dd><p>Dispatches action to toggle Drawer State in Store</p>
-</dd>
-<dt><a href="#logout">logout</a></dt>
-<dd><p>Dispatches action to remove current global user and remove View State from DB</p>
-</dd>
-<dt><a href="#changeTheme">changeTheme</a></dt>
-<dd><p>Dispatches action to set a global theme
-requries theme type (darkTheme,lightTheme)</p>
-</dd>
-<dt><a href="#setDayView">setDayView</a></dt>
-<dd><p>Dispatches action to set if dayview or not (=weekview)</p>
-</dd>
-<dt><a href="#setViewState">setViewState</a></dt>
-<dd><p>Dispatches action to set current ViewState</p>
-</dd>
-<dt><a href="#getViewState">getViewState</a></dt>
-<dd><p>Dispatches action to read saved ViewSate from idb and sets it as current ViewState</p>
-</dd>
-</dl>
+## Global Actions
 
 <a name="setCurrentUser"></a>
 
-## setCurrentUser
+### setCurrentUser
 Dispatches action to set a specific user as the current global user
 requries username and type (student, teacher)
 
@@ -45,25 +46,25 @@ requries username and type (student, teacher)
 
 <a name="getPossibleNames"></a>
 
-## getPossibleNames
+### getPossibleNames
 Dispatches action to make API call to fetch all Usernames
 
 **Kind**: global constant  
 <a name="toggleDrawer"></a>
 
-## toggleDrawer
+### toggleDrawer
 Dispatches action to toggle Drawer State in Store
 
 **Kind**: global constant  
 <a name="logout"></a>
 
-## logout
+### logout
 Dispatches action to remove current global user and remove View State from DB
 
 **Kind**: global constant  
 <a name="changeTheme"></a>
 
-## changeTheme
+### changeTheme
 Dispatches action to set a global theme
 requries theme type (darkTheme,lightTheme)
 
@@ -75,7 +76,7 @@ requries theme type (darkTheme,lightTheme)
 
 <a name="setDayView"></a>
 
-## setDayView
+### setDayView
 Dispatches action to set if dayview or not (=weekview)
 
 **Kind**: global constant  
@@ -86,7 +87,7 @@ Dispatches action to set if dayview or not (=weekview)
 
 <a name="setViewState"></a>
 
-## setViewState
+### setViewState
 Dispatches action to set current ViewState
 
 **Kind**: global constant  
@@ -97,40 +98,22 @@ Dispatches action to set current ViewState
 
 <a name="getViewState"></a>
 
-## getViewState
+### getViewState
 Dispatches action to read saved ViewSate from idb and sets it as current ViewState
 
 **Kind**: global constant  
 
-## Constants
-
-<dl>
-<dt><a href="#getAllMensas">getAllMensas</a></dt>
-<dd><p>Dispatches action to make API call to fetch all mensas</p>
-</dd>
-<dt><a href="#getMenuPlan">getMenuPlan</a></dt>
-<dd><p>Dispatches action to get menuplan for specific facility on specific date</p>
-</dd>
-<dt><a href="#swipeRight">swipeRight</a></dt>
-<dd><p>Dispatches action to perform swipe right</p>
-</dd>
-<dt><a href="#swipeLeft">swipeLeft</a></dt>
-<dd><p>Dispatches action to perform swipe left</p>
-</dd>
-<dt><a href="#gotoDay">gotoDay</a></dt>
-<dd><p>Dispatches action to navigate to a specific targetDate</p>
-</dd>
-</dl>
+## Mensa Actions
 
 <a name="getAllMensas"></a>
 
-## getAllMensas
+### getAllMensas
 Dispatches action to make API call to fetch all mensas
 
 **Kind**: global constant  
 <a name="getMenuPlan"></a>
 
-## getMenuPlan
+### getMenuPlan
 Dispatches action to get menuplan for specific facility on specific date
 
 **Kind**: global constant  
@@ -143,19 +126,19 @@ Dispatches action to get menuplan for specific facility on specific date
 
 <a name="swipeRight"></a>
 
-## swipeRight
+### swipeRight
 Dispatches action to perform swipe right
 
 **Kind**: global constant  
 <a name="swipeLeft"></a>
 
-## swipeLeft
+### swipeLeft
 Dispatches action to perform swipe left
 
 **Kind**: global constant  
 <a name="gotoDay"></a>
 
-## gotoDay
+### gotoDay
 Dispatches action to navigate to a specific targetDate
 
 **Kind**: global constant  
@@ -165,30 +148,17 @@ Dispatches action to navigate to a specific targetDate
 | targetDate | <code>Date</code> | 
 
 
-## Constants
-
-<dl>
-<dt><a href="#fetchFreeRoomData">fetchFreeRoomData</a></dt>
-<dd><p>Dispatches action to make API call to fetch free room data</p>
-</dd>
-<dt><a href="#getFreeRoomsByTime">getFreeRoomsByTime</a></dt>
-<dd><p>Dispatches action to get free rooms by time between parameters for
-startTime and endTime</p>
-</dd>
-<dt><a href="#changeFloor">changeFloor</a></dt>
-<dd><p>Dispatches action to change selected floor</p>
-</dd>
-</dl>
+## Room Search Actions
 
 <a name="fetchFreeRoomData"></a>
 
-## fetchFreeRoomData
+### fetchFreeRoomData
 Dispatches action to make API call to fetch free room data
 
 **Kind**: global constant  
 <a name="getFreeRoomsByTime"></a>
 
-## getFreeRoomsByTime
+### getFreeRoomsByTime
 Dispatches action to get free rooms by time between parameters for
 startTime and endTime
 
@@ -201,7 +171,7 @@ startTime and endTime
 
 <a name="changeFloor"></a>
 
-## changeFloor
+### changeFloor
 Dispatches action to change selected floor
 
 **Kind**: global constant  
@@ -211,30 +181,11 @@ Dispatches action to change selected floor
 | selectedFloor | <code>string</code> | 
 
 
-## Constants
-
-<dl>
-<dt><a href="#getSchedule">getSchedule</a></dt>
-<dd><p>Dispatches action to get Schedule for user
-Differentiates between logged in user and user in search</p>
-</dd>
-<dt><a href="#swipeRight">swipeRight</a></dt>
-<dd><p>Dispatches action to perform swipe right</p>
-</dd>
-<dt><a href="#swipeLeft">swipeLeft</a></dt>
-<dd><p>Dispatches action to perform swipe left</p>
-</dd>
-<dt><a href="#gotoDay">gotoDay</a></dt>
-<dd><p>Dispatches action to set current view day in store</p>
-</dd>
-<dt><a href="#clearSearch">clearSearch</a></dt>
-<dd><p>Dispatches action to clear current search from store</p>
-</dd>
-</dl>
+## Schedule Actions
 
 <a name="getSchedule"></a>
 
-## getSchedule
+### getSchedule
 Dispatches action to get Schedule for user
 Differentiates between logged in user and user in search
 
@@ -248,19 +199,19 @@ Differentiates between logged in user and user in search
 
 <a name="swipeRight"></a>
 
-## swipeRight
+### swipeRight
 Dispatches action to perform swipe right
 
 **Kind**: global constant  
 <a name="swipeLeft"></a>
 
-## swipeLeft
+### swipeLeft
 Dispatches action to perform swipe left
 
 **Kind**: global constant  
 <a name="gotoDay"></a>
 
-## gotoDay
+### gotoDay
 Dispatches action to set current view day in store
 
 **Kind**: global constant  
@@ -271,31 +222,22 @@ Dispatches action to set current view day in store
 
 <a name="clearSearch"></a>
 
-## clearSearch
+### clearSearch
 Dispatches action to clear current search from store
 
 **Kind**: global constant  
 
-## Constants
-
-<dl>
-<dt><a href="#getVszhawFeed">getVszhawFeed</a></dt>
-<dd><p>Dispatches action to make api call to get vszhaw rss feed</p>
-</dd>
-<dt><a href="#getVszhawEvents">getVszhawEvents</a></dt>
-<dd><p>Dispatches action to make api request to get next zszhaw event</p>
-</dd>
-</dl>
+## VsZhaw Actions
 
 <a name="getVszhawFeed"></a>
 
-## getVszhawFeed
+### getVszhawFeed
 Dispatches action to make api call to get vszhaw rss feed
 
 **Kind**: global constant  
 <a name="getVszhawEvents"></a>
 
-## getVszhawEvents
+### getVszhawEvents
 Dispatches action to make api request to get next zszhaw event
 
 **Kind**: global constant  
