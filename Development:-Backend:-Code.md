@@ -1,6 +1,19 @@
 ## Content  <!-- omit in toc -->
 
-
+- [CampusInfoAdapter](#campusinfoadapter)
+	- [CampusInfoAdapter.exports.getScheduleResource(route, name, startDate, days) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetscheduleresourceroute-name-startdate-days--codepromisecode)
+	- [CampusInfoAdapter.exports.getPossibleNames(route) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetpossiblenamesroute--codepromisecode)
+	- [CampusInfoAdapter.exports.getFacilities() ⇒ <code>Promise</code>](#campusinfoadapterexportsgetfacilities--codepromisecode)
+	- [CampusInfoAdapter.exports.getMensaResource(facilityId, date) ⇒ <code>Promise</code>](#campusinfoadapterexportsgetmensaresourcefacilityid-date--codepromisecode)
+	- [CampusInfoAdapter.filterMenuPlansByFacilityId(menuPlans, facilityId) ⇒](#campusinfoadapterfiltermenuplansbyfacilityidmenuplans-facilityid-)
+- [VszhawAdapter](#vszhawadapter)
+	- [getVszhawRSS() ⇒ <code>Promise</code>](#getvszhawrss--codepromisecode)
+	- [getVszhawEvents() ⇒ <code>Promise</code>](#getvszhawevents--codepromisecode)
+- [createFreeRoomsJson](#createfreeroomsjson)
+	- [defaultSlots](#defaultslots)
+	- [createFreeRoomsObject() ⇒](#createfreeroomsobject-)
+	- [logToFile](#logtofile)
+	- [toRes(res, [status])](#toresres-status)
 
 <a name="CampusInfoAdapter"></a>
 
@@ -84,14 +97,14 @@ Functions that handle all communication with the vszhaw webpage
 **Kind**: global namespace  
 <a name="getVszhawRSS"></a>
 
-## getVszhawRSS() ⇒ <code>Promise</code>
+### getVszhawRSS() ⇒ <code>Promise</code>
 Async Function that reads rss feed from vszhaw.ch
 
 **Kind**: global function  
 **Returns**: <code>Promise</code> - On success the promise will be resolved with a list of articles.  
 <a name="getVszhawEvents"></a>
 
-## getVszhawEvents() ⇒ <code>Promise</code>
+### getVszhawEvents() ⇒ <code>Promise</code>
 Async Function that gets all vszhaw events for the current month.
 
 **Kind**: global function  
@@ -105,13 +118,13 @@ Async Function that creates new freeRooms Object using createFreeRoomsObject and
 **Kind**: global constant  
 <a name="defaultSlots"></a>
 
-## defaultSlots
+### defaultSlots
 Default slots
 
 **Kind**: global constant  
 <a name="createFreeRoomsObject"></a>
 
-## createFreeRoomsObject() ⇒
+### createFreeRoomsObject() ⇒
 Async Function that creates a Object that contains all free Rooms for current day.
 
 **Kind**: global function  
@@ -120,7 +133,7 @@ Async Function that creates a Object that contains all free Rooms for current da
 
 <a name="logToFile"></a>
 
-## logToFile
+### logToFile
 Function used to write to log file.
 
 **Kind**: global constant  
@@ -134,7 +147,7 @@ Function used to write to log file.
 
 <a name="toRes"></a>
 
-## toRes(res, [status])
+### toRes(res, [status])
 Creates a callback that proxies node callback style arguments to an Express Response object.
 
 **Kind**: global function  
