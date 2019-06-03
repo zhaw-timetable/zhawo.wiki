@@ -25,9 +25,6 @@ Push your code and deploy
 git push deploy master
 ```
 
-Todo : add to travis
-https://docs.travis-ci.com/user/deployment/custom/
-
 ## Setup new Server
 
 The following steps are needed to deploy ZHAWo to a new server.
