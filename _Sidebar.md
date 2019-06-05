@@ -9,6 +9,7 @@
       * [Design](./Development%3A-Frontend%3A-Design)
       * [SerivceWorker](./Development%3A-Frontend%3A-SerivceWorker)
       * [Stores](./Development%3A-Frontend%3A-Stores)
+    * [Testing](./Development%3A-Testing)
   * [Deploy](./Deploy)
   * [Documentation](./Documentation)
     * [Latex](./Documentation%3A-Latex)
