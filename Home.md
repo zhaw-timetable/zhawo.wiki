@@ -13,7 +13,7 @@ The latest release version of this project can be found here: [Latest release](h
 
 If you want to develop this project further see [Development](https://github.com/zhaw-timetable/zhawo/wiki/Development) for information about how the application is built up and [Deploy](https://github.com/zhaw-timetable/zhawo/wiki/Deploy) for information on how to deploy this project.
 
-ZHAWo was developed as a Bachelor Thesis. The thesis can be found [here](https://github.com/zhaw-timetable/zhawo/blob/master/docs/Bachelorarbeit_ZHAWo_Bachmann_Visser.pdf).
+ZHAWo was developed as a Bachelor Thesis. The thesis and appendix can be found [here](https://github.com/zhaw-timetable/zhawo/tree/master/docs/ZHAWo-Bachelorarbeit).
 
 Further information can be found in this wiki.
 
