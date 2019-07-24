@@ -221,22 +221,6 @@ Add line:
 <user-name> ALL=(ALL) NOPASSWD: /home/<user-name>/startZhawo.sh
 ```
 
-### Get server certificate from Lets Encrypt
-
-Register free domain, f.ex. on dot.tk. Configure with an A record pointing to ZHAW Server IP (name: _blank_, target: 160.85.252.131).
-
-If port 80 is open, follow instructions on https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx.html.
-
-If not, perform DNS challenge (after installing certbot):
-
-```
-certbot -d zhawo.ml --manual --preferred-challenges dns certonly
-```
-
-Follo the instructions and add TXT record (name: \_acme-challenge, target: <CHALLENGE_STRING>). Wait until record is visible (check with: https://mxtoolbox.com/SuperTool.aspx?action=txt, enter \_acme-challenge.zhawo.ml).
-
-Certbot will create certificate and private key in `/etc/letsencrypt/live/zhawo.ml/`.
-
 ### Set up nginx server as reverse proxy to express
 
 Install nginx service:
@@ -290,9 +274,48 @@ sudo systemctl restart nginx
 sudo systemctl enable nginx
 ```
 
-### Set up automatic certificate renewal
+### Get server certificate from Lets Encrypt
 
-todo
+Register free domain, f.ex. on dot.tk. Configure with an A record pointing to ZHAW Server IP (name: _blank_, target: 160.85.252.131).
+
+If port 80 is open, follow instructions on https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx.html. This will also set up auto renewal of the certificate when it is close to expiration.
+
+If not, perform DNS challenge (after installing certbot):
+Note that the certificate will no auto renew with this method, this should not really be used unless you absolutely cant open port 80.
+
+```
+certbot -d zhawo.ml --manual --preferred-challenges dns certonly
+```
+
+Follow the instructions and add TXT record (name: \_acme-challenge, target: <CHALLENGE_STRING>). Wait until record is visible (check with: https://mxtoolbox.com/SuperTool.aspx?action=txt, enter \_acme-challenge.zhawo.ml).
+
+Certbot will create certificate and private key in `/etc/letsencrypt/live/zhawo.ml/`.
+
+To check expiration of certificate (might have to install ssl-cert-check):
+```
+sudo ssl-cert-check -c /etc/letsencrypt/live/zhawo.ml/cert.pem
+```
+### Get server certificate from Lets Encrypt
+
+Register free domain, f.ex. on dot.tk. Configure with an A record pointing to ZHAW Server IP (name: _blank_, target: 160.85.252.131).
+
+If port 80 is open, follow instructions on https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx.html. This will also set up auto renewal of the certificate when it is close to expiration.
+
+If not, perform DNS challenge (after installing certbot):
+Note that the certificate will no auto renew with this method, this should not really be used unless you absolutely cant open port 80.
+
+```
+certbot -d zhawo.ml --manual --preferred-challenges dns certonly
+```
+
+Follow the instructions and add TXT record (name: \_acme-challenge, target: <CHALLENGE_STRING>). Wait until record is visible (check with: https://mxtoolbox.com/SuperTool.aspx?action=txt, enter \_acme-challenge.zhawo.ml).
+
+Certbot will create certificate and private key in `/etc/letsencrypt/live/zhawo.ml/`.
+
+To check expiration of certificate (might have to install ssl-cert-check):
+```
+sudo ssl-cert-check -c /etc/letsencrypt/live/zhawo.ml/cert.pem
+```
 
 ### Links
 
@@ -309,3 +332,5 @@ https://stackoverflow.com/questions/24965160/use-sudoer-to-restart-server-in-pos
 https://superuser.com/questions/745762/how-to-execute-commands-as-root-in-git-post-receive-hook/745773#745773
 
 https://www.digitalocean.com/community/tutorials/how-to-configure-nginx-with-ssl-as-a-reverse-proxy-for-jenkins
+
+https://certbot.eff.org/lets-encrypt/
